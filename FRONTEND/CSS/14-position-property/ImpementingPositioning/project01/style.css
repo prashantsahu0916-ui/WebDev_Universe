@@ -1,0 +1,113 @@
+@font-face {
+  font-family: "Helvetica";
+  src: url("./HelveticaNowDisplay-ExtBdlta.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica", sans-serif;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+#main {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d6c7b5, #aebdca);
+}
+
+#nav a {
+  color: black;
+  text-decoration: none;
+  margin-right: 30px;
+  font-size: 25px;
+}
+#nav {
+  padding: 30px 70px;
+  display: flex;
+  justify-content: space-between;
+}
+#main > h1 {
+  font-size: 250px;
+  padding-left: 30px;
+  font-weight: 400;
+}
+#botleft {
+  width: 300px;
+  position: absolute;
+  bottom: 20%;
+  left: 5%;
+}
+#botleft h3 {
+  font-size: 30px;
+}
+#botleft p {
+  font-size: 18px;
+  margin-top: 5px;
+}
+#botleft h4 {
+  margin-top: 50px;
+  font-size: 30px;
+}
+#bottombar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 30px 70px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+#bottombar a {
+  color: black;
+  text-decoration: none;
+  font-size: 32px;
+}
+#main > img {
+  height: 350px;
+  position: absolute;
+}
+#main #first {
+  height: 300px;
+  top: 40%;
+  left: 55%;
+  border-radius: 10px;
+}
+#main #second {
+  height: 200px;
+  top: 45%;
+  left: 35%;
+  border-radius: 10px;
+}
+#main #third {
+  height: 250px;
+  top: 60%;
+  left: 50%;
+  border-radius: 10px;
+}
+#m {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Helvetica", sans-serif;
+}
+#nav #m h3 {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
