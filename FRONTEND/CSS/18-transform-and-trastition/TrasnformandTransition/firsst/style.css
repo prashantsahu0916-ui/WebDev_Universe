@@ -1,0 +1,82 @@
+/* Universal Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML & Body */
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+.main {
+  padding: 20px;
+  background: linear-gradient(rgb(64, 4, 64), rgb(8, 8, 54));
+  height: 50%;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow: auto;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+.card {
+  overflow: hidden;
+  height: 350px;
+  width: 350px;
+  border-radius: 10px;
+  position: relative;
+  flex-shrink: 0;
+}
+.card img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+.bottom {
+  height: 50%;
+  width: 100%;
+  background: linear-gradient(transparent, black);
+  position: absolute;
+  transition: bottom 0.4s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  bottom: -40%;
+}
+.card:hover .bottom {
+  bottom: 0;
+}
+.bottom h3 {
+  color: white;
+  font-size: 30px;
+}
+h1 {
+  text-align: center;
+  color: rgb(8, 42, 8);
+  font-weight: 200px;
+}
+#name {
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(rgb(8, 8, 54), rgb(64, 4, 64));
+}
+#name h1 {
+  font-size: 250px;
+  text-align: center;
+  background: url(https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+#name p {
+  text-align: center;
+  font-size: 100px;
+  background: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTg0dDc5bzN6cTlnYmcwaTcyaWJ5dGZrbWU2am5lMDIxcWNmdWVlMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QIkavkylBv0Z2/giphy.gif);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  -webkit-text-stroke: 2px black;
+}
