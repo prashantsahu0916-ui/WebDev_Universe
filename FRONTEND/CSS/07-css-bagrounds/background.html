@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      h1 {
+        /* background-color: aquamarine;
+            background: red; both are working */
+        background-color: red;
+      }
+      div {
+        /* background-image: url(); */
+        background: url("https://i.pinimg.com/736x/f6/6a/e7/f66ae7428d7858ed960c13cb9a54bf46.jpg");
+        height: 100vh;
+        width: 100%;
+        background-repeat: no-repeat; /* if image size is small than the container than the background 
+        image is repeat to cover all background but this property stops this and background 
+        size cover property se bo fix ho jata hai image but uska resoulation increase ho jata hai */
+        background-size: cover;
+        background-position: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>this is h1</h1>
+    <div></div>
+  </body>
+</html>

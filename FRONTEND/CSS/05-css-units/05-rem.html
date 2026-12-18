@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* 1 rem = font size of relative root element (html)
+        if forn size of 40px then 1 rem = 40px and 3 rem = 120px like below example
+        by default html has 16px */
+      html {
+        font-size: 40px;
+      }
+      #parent {
+        font-size: 20px;
+      }
+      #child {
+        height: 3rem;
+        width: 3rem;
+        background-color: brown;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="parent">
+      <div id="child"></div>
+    </div>
+  </body>
+</html>

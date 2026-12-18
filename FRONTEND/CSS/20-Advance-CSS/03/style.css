@@ -1,0 +1,53 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HTML & Body */
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center; anchor-name: --some-anchor;
+   
+}
+.box{
+    height: 200px;
+    width: 200px;
+}
+.box:hover{
+     anchor-name: --some-anchor;
+
+}
+.red{
+    background-color: red;
+   
+}
+.green{
+    background-color: green;
+}
+.blue
+{
+    background-color: blue;
+}
+.anchor{
+    background-color: #b9b9b9;
+    border-radius: 10px;
+    position: absolute;
+    top:anchor(top);
+    left:anchor(left);
+    right: anchor(right);
+    bottom: anchor(bottom);
+    pointer-events: none;
+   
+    position-anchor: --some-anchor;
+    transition: all 0.3s linear;
+    mix-blend-mode: difference;
+
+}

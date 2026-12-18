@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .parent {
+        height: 100vh;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      input {
+        padding: 10px 20px;
+        border-radius: 10px;
+        border: none;
+      }
+      input:focus {
+        outline: none;
+        /* koi bhi kaam karvane ke liye faltu */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <input type="text" placeholder="Enter your name" />
+    </div>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: black;
+        color: white;
+      }
+      ul {
+        padding: 50px 20px;
+        font-size: 20px;
+      }
+      /* ul li:nth-child(2), li:nth-child(6){
+        background-color: purple;
+      } */
+      ul li:nth-child(2n) {
+        background-color: red;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>prashant</li>
+      <li>Lalit</li>
+      <li>Suyash</li>
+      <li>Yogesh</li>
+    </ul>
+  </body>
+</html>

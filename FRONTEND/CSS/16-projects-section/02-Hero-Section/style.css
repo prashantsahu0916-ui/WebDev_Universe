@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255);
+  padding: 40px, 20px;
+  box-shadow: 0px 0px 10px grey;
+}
+header nav {
+  display: flex;
+  gap: 20px;
+}
+nav a {
+  text-decoration: none;
+  font-size: 18px;
+}
+#btn {
+  padding: 10px 40px;
+  background-color: #4a33df;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#hero {
+  background-color: #f7f7fd;
+  height: calc(100vh - 85px);
+  padding: 20px, 0px;
+}
+.hero-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0px auto;
+}
+.hero-wrapper #left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#left h1 {
+  font-size: 60px;
+  line-height: 60px;
+}
+#left h1 span {
+  color: #4a33df;
+}
+#left p {
+  max-width: 400px;
+  font-size: 20px;
+  color: #848a9b;
+}
+#left #hero-btns {
+  display: flex;
+  gap: 20px;
+}
+#left #hero-btns button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+#hero-btns #btn1 {
+  background-color: #4a33df;
+  color: white;
+}
+#hero-btns #btn2 {
+  border: 2px solid #4a33df;
+}
+
+.hero-wrapper #left #status {
+  background-color: #8f83c6;
+  padding: 6px 20px;
+  border-radius: 20px;
+  width: fit-content;
+}
+.hero-wrapper #right img {
+  height: 600px;
+}

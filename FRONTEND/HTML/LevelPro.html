@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <headr></headr>
+    <main>
+       <!--LIST in html lists are used to represetn real life list data
+       There are two types of list unordered (like in any points ) and ordered(like with proper unique number )--> 
+       <!--Unordered list-- we cna also main sublist inside any list point-->
+       <ul>
+        <li>Apple
+            <ul>
+                <li>  red </li> 
+                <li>  chery</li>
+            </ul>
+        </li>
+        <li> Grapes</li>
+        <li> mangoes</li>
+       </ul>
+       <!--Ordered list-->
+        <ol>
+        <li>Apple
+            <!--inside unordered-->
+            <ul>
+                <li>  red </li> 
+                <li>  chery</li>
+            </ul>
+        </li>
+        <li> Grapes</li>
+        <!--inside ordered-->
+        <ol>
+            <li>green</li>
+        </ol>
+        <li> mangoes</li>
+       </ol>
+       <!--WE can also add some atreibutes to change number with rommon bullet points etc go to documentry-->
+
+       <table>
+        <!--Do hw practice-->
+       </table>
+
+       <!--Form in HTML
+       forms are u sed to collect data from the user eg sign up / login/ -->
+
+        <!-- here action attribute is used to define what adction needs to be perfomed when a form is submitted or where data goes after sumbition here we wiete one php backed file(not in use)-->
+       <form action ="/action.php">
+          <!--for take input we can input two types - text (texts visual) , password(texts don't visual) -->
+          <input type="text" placeholder="Enter user name" />
+         <!--here another placeholder atribute used for something is show before write-->
+         <br>
+         <input type = "password" placeholder="password" />
+
+         <!--lable is used for if we make any button so if we click anywhere in button it will be press withour lable it can't-->
+         <label for="1"> 
+            <input type="radio" value = " class XI" name="class" id ="1">class XI
+            </label>
+            <label for ="2">
+             <input type="radio" value = " class XII" name="class" id ="2">class XII
+         </label>
+         <br>
+         <!--with ratio we can only choose one option than come to checkbox-->
+         <label for="math">
+            <input type="checkbox" value="Math" name="subject" id="math">Math
+         </label>
+        
+          <label for="phy">
+            <input type="checkbox" value="Physics" name="subject" id="math">Physics
+         </label>
+          <label for="chem">
+            <input type="checkbox" value="Chemistry" name="subject" id="math">Chemistry
+         </label>
+         <br>
+         <textarea name="feedback"  id="101" placeholder="Plese give feedback here" rows="5"></textarea>
+
+       </form>
+
+
+
+    </main>
+    <footer> </footer>
+</body>
+</html>

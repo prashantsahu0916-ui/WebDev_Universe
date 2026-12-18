@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      .test {
+        background-color: red;
+      }
+      #t2 {
+        background-color: black;
+        color: white;
+      }
+      #t3 {
+        background-color: red;
+      }
+      h1 {
+        background-color: red;
+      }
+      #t1 {
+        background-color: aquamarine;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="t1">tag sector has less priority compare to all</h1>
+    <h2 id="t2" class="test1">
+      if we have class or id in same element so id has more priority compare to
+      class so id's property will aplay
+    </h2>
+    <h2 id="t3" style="background-color: aquamarine">
+      if we have id or inline in same element t2 so inline has more periority
+      comapre to id so inliine's property will aply
+    </h2>
+    <h5>inline -- id -- class -- tag</h5>
+  </body>
+</html>

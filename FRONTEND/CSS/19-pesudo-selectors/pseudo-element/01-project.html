@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+      }
+      button {
+        border: none;
+        background-color: transparent;
+        color: white;
+        font-size: 30px;
+        cursor: pointer;
+        position: relative;
+        /* text-decoration: underline; */
+        /* border-bottom: 1px solid white; */
+        /* above both have no costimization in line */
+      }
+      button::before {
+        content: "";
+        width: 0px;
+        height: 3px;
+        background-color: brown;
+        bottom: -4px;
+        position: absolute;
+      }
+      button:hover::before {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <button>Hover me</button>
+  </body>
+</html>

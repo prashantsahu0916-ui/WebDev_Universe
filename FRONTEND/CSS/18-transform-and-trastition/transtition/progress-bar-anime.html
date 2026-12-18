@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+        color: white;
+        flex-direction: column;
+      }
+      .status {
+        width: 500px;
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 10px;
+      }
+      .prograss-card {
+        width: 500px;
+        height: 50px;
+        background-color: white;
+        border-radius: 50px;
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+      }
+      .prograss-card::before {
+        content: "";
+        width: 0px;
+        height: 100%;
+        background-color: brown;
+        position: absolute;
+      }
+      .prograss-card:hover::before {
+        width: 100%;
+        transition-property: width;
+        transition-duration: 0.3s;
+        transition-timing-function: linear;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="status">
+      <span> 0%</span>
+      <span> 100%</span>
+    </div>
+    <div class="prograss-card"></div>
+  </body>
+</html>
