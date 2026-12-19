@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Ye page inline CSS use karta hai - style seedha tag ke andar style attribute me hai -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,7 +7,28 @@
     <title>Document</title>
   </head>
   <body>
+    <!-- style attribute sirf isi h1 par lagega, dusre h1 par nahi -->
     <h1 style="color: red">Hello how are you</h1>
     <h2 style="color: purple">Hello how are you</h2>
   </body>
 </html>
+
+<!--
+Important Concepts:
+1. Inline CSS: Style tag ke style attribute me likha jata hai. Sirf usi ek element par lagta hai.
+2. Priority: Inline CSS ki priority sabse zyada hoti hai - ye internal aur external CSS ko override kar deta hai,
+   sirf !important isse upar hota hai.
+3. Drawback: Reuse nahi hota. Har element ke liye alag likhna padta hai, HTML ganda ho jata hai,
+   aur change karna mushkil hota hai. Isliye bade projects me avoid karte hain.
+4. Kab use karein: Quick testing, email templates, ya JavaScript se dynamic style badalne ke liye.
+
+Interview Questions:
+Q1. What is inline CSS and what is its priority?
+A. Inline CSS is written in the style attribute of an HTML tag. It has the highest priority among normal styles and overrides internal and external CSS, unless !important is used.
+
+Q2. Why should inline CSS be avoided in large projects?
+A. Because it cannot be reused, it mixes design with structure, makes HTML hard to read, and changing a style means editing every element separately.
+
+Q3. Which CSS wins if inline, internal and external all style the same element?
+A. Inline CSS wins because its specificity is the highest. Between internal and external, whichever comes later in the document wins if specificity is equal.
+-->
