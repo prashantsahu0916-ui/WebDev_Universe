@@ -1,13 +1,17 @@
 <!DOCTYPE html>
+<!-- Ye page internal CSS use karta hai - style head ke andar <style> tag me hai -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
+    <!-- viewport me width=device-width hona chahiye tha, pehle sirf width= tha - fix kar diya -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        /* Is page ke saare h1 blue honge */
         h1{
             color: blue;
         }
+        /* h2 ka background black, text white */
         h2{
             background-color: black;
             color: white;
@@ -19,3 +23,23 @@
     <h2>Hello how are you </h2>
 </body>
 </html>
+
+<!--
+Important Concepts:
+1. Internal CSS: Style <style> tag me head ke andar likha jata hai. Sirf usi ek HTML page par lagta hai.
+2. Inline se fark: Internal CSS ek selector se page ke saare same elements ko style kar sakta hai,
+   inline sirf ek element ko karta hai.
+3. External se fark: External CSS kai pages me reuse hoti hai, internal sirf ek page ke liye hai.
+   Ek hi page ka special style ho to internal theek hai.
+4. Priority: Inline > Internal/External. Internal aur external me jo baad me aaye, wo jeet-ta hai agar specificity barabar ho.
+
+Interview Questions:
+Q1. What is internal CSS?
+A. Internal CSS is written inside a style tag in the head section of an HTML page. It applies only to that single page.
+
+Q2. When would you use internal CSS instead of external CSS?
+A. When a single page needs unique styles that are not shared with other pages, or for small demos and email templates.
+
+Q3. What is the priority order of inline, internal and external CSS?
+A. Inline CSS has the highest priority. Between internal and external, the one that appears later in the document wins when specificity is equal.
+-->
