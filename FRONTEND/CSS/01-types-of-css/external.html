@@ -1,15 +1,42 @@
 <!doctype html>
+<!-- Ye page external CSS use karta hai - style alag external.css file me hai -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- viewport mobile par page sahi size me dikhata hai -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
 
+    <!-- link tag external.css ko is page se jodta hai.
+         rel="stylesheet" browser ko batata hai ki ye CSS file hai,
+         href me file ka path hai -->
     <link rel="stylesheet" href="external.css" />
   </head>
   <body>
+    <!-- h1 blue hoga, h2 black background par white hoga - external.css se.
+         h3 ke liye CSS me koi style nahi hai, isliye default dikhega -->
     <h1>hello this is h1</h1>
     <h2>hello this is h2</h2>
     <h3>hello this is h3</h3>
   </body>
 </html>
+
+<!--
+Important Concepts:
+1. External CSS linking: <link rel="stylesheet" href="file.css"> head ke andar likha jata hai.
+   Browser page load karte time CSS file download karke style apply karta hai.
+2. Same folder path: href="external.css" matlab CSS file HTML ke same folder me hai.
+   Dusre folder me ho to path dena padta hai, jaise href="css/style.css".
+3. Default styles: Jis element ke liye CSS nahi likha, wo browser ke default style me dikhta hai, jaise yahan h3.
+4. Viewport meta: Mobile responsive design ke liye zaroori hai, page ko device ki width ke hisaab se scale karta hai.
+
+Interview Questions:
+Q1. Where do you place the link tag for external CSS and why?
+A. Inside the head section, so the browser loads the styles before rendering the body. This prevents unstyled content from flashing on the screen.
+
+Q2. What is the difference between rel and href in the link tag?
+A. rel defines the relationship between the HTML page and the linked file, here stylesheet. href gives the path or URL of the CSS file.
+
+Q3. What happens if the CSS file path in href is wrong?
+A. The browser cannot load the stylesheet, so the page appears with only default browser styles and no custom design.
+-->
