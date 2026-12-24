@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Teeno type ek saath: h1 inline (black), h2 internal <style> (orange), h3 external example1.css (purple). Har element par alag type, isliye teeno dikhenge. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -15,8 +16,21 @@
     </style>
   </head>
   <body>
-    <h1 style = "background-color: black; color: white;" >hello this is h1 /h1>
+    <h1 style = "background-color: black; color: white;" >hello this is h1</h1>
         <h2>hello this is h2</h2>
         <h3>hello this is h3</h3>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Inline CSS: style attribute element ke andar; Internal: <style> head me; External: alag file link se.
+- Cascading: jab same element/property par multiple rules hon to specificity + order decide karta hai kaun jeetega.
+- Inline sabse zyada priority rakhta hai, isliye avoid karna chahiye - maintain karna mushkil hota hai.
+
+Interview Questions:
+Q1. What are the three ways to add CSS?
+A. Inline using the style attribute, internal using a style tag in the head, and external using a separate CSS file linked with the link tag.
+Q2. Which CSS wins if all three target the same element?
+A. Inline wins over internal and external. Between internal and external, the one written later in the document wins when specificity is equal.
+===== End Mentor Notes ===== -->

@@ -1,16 +1,31 @@
 <!DOCTYPE html>
+<!-- Mentor Note: confirm() haan/naa wala sawal hai - OK = true, Cancel = false. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Confirm</title>
     <script>
-        let result;
-        result = confirm("Are You Sure to log out");
-        document.write(`your response ${result}`);
+        let result; // jawab store karne ke liye variable
+        result = confirm("Are You Sure to log out"); // OK dabaye to true, Cancel dabaye to false
+        document.write(`your response ${result}`); // template literal se true/false page par print
     </script>
 </head>
 <body>
     
 </body>
 </html>
+<!--
+Important Concepts:
+- confirm(message): OK aur Cancel do button; return value boolean (true/false) hoti hai.
+- Real use: logout/delete jaisi action se pehle if (confirm(...)) { ... } likh kar confirmation lete hain.
+- alert/prompt/confirm teeno blocking hain - jawab mile bina aage ka code nahi chalta.
+
+Interview Questions:
+Q1. What does confirm() return?
+A. It returns true if the user clicks OK and false if the user clicks Cancel.
+Q2. Where is confirm() commonly used?
+A. Before destructive or important actions like logout or delete, to ask the user for confirmation.
+Q3. How is confirm() different from alert()?
+A. alert only shows a message with OK, while confirm asks a yes/no question and returns a boolean.
+-->

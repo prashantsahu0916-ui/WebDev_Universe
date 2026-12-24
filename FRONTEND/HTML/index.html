@@ -1,6 +1,14 @@
 <!---- we can write also .htm in place of .html -->
 <!--MDN reference for documentation html by the mozilla-->
 <!DOCTYPE html>  
+<!--
+MENTOR NOTES (Hinglish):
+- TYPO FIX: img me 'atl' ko 'alt' kiya, warna alt text kaam nahi karta.
+- Headings h1-h5, hr, p, anchor (absolute vs relative link), img, b/i/u, big/small, sub/sup, pre - basics ki practice.
+- Relative link '/nextpage.html' root se shuru hota hai; same folder ke liye 'nextpage.html' zyada sahi rehta.
+- pre tag spaces aur line breaks jaisa hai waisa dikhata hai.
+- big tag purana/deprecated hai, CSS font-size use karo.
+-->
 <html lang="en">
 <head>    <!---- head tag is a part of html tag that's contain meta inpormation it means it iner contain dosen't show in web page -->
     <meta charset="UTF-8">
@@ -31,7 +39,7 @@
     <!--this alt (atribuate)  = "FuckYouImage" is used for if whenever the the internet wil be slow or the image will not be load or url will be wrong than the image name we mentioned "FuckYouImage" shows with image icon-->
    <br>
    <!--This is relative image self web-->
-   <img src = "image.png" atl = "reload" width="200"/>
+   <img src = "image.png" alt = "reload" width="200"/>
   <br>
   <hr>
   <b>BOLD TAG</b>
@@ -61,3 +69,19 @@
 <HR>    
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Heading hierarchy h1-h6 for structure/SEO.
+- Absolute vs relative URLs.
+- Inline formatting tags and sub/superscript.
+- pre preserves whitespace; HTML normally collapses it.
+
+INTERVIEW QUESTIONS:
+Q1. Absolute vs relative link?
+A1. Absolute is full URL; relative resolves against current page location.
+Q2. Why only one h1 generally?
+A2. It declares main topic; hierarchy helps SEO and screen-reader navigation.
+Q3. What is alt attribute for?
+A3. Fallback text if image fails and description for screen readers.
+-->

@@ -10,6 +10,7 @@ html,
 body {
   width: 100%;
   height: 100%;
+  /* flex + center: dono button screen ke beech mein aayenge */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -17,6 +18,7 @@ body {
   background-color: black;
   font-family: Arial, sans-serif;
 }
+/* h1 absolute hai, isliye flex flow se bahar upar ki taraf dikhta hai */
 h1 {
     position: absolute;
     top: 35%;
@@ -33,6 +35,21 @@ button {
   cursor: pointer;
   border: none;
   border-radius: 5px;
+  /* gradient: left se right do rang smoothly milte hain */
   background: linear-gradient(to right, #ff7e5f, #feb47b);
+ /* NOTE: font-size do baar likha hai (1.5rem phir 2rem), baad wala 2rem hi lagega */
  font-size: 2rem;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Universal reset (* margin/padding 0, box-sizing border-box) har browser mein ek jaisa layout deta hai.
+   - Flexbox centering: justify-content main axis, align-items cross axis par center karta hai.
+   - position absolute element ko normal flow se nikaal deta hai; top/right se jagah tay hoti hai.
+   - Same property do baar likho to CSS mein baad wali jeet-ti hai (cascade).
+   Interview Questions:
+   Q1. What does box-sizing: border-box do?
+   A. It makes width and height include padding and border, so the element size stays predictable.
+   Q2. How do you center an element with Flexbox?
+   A. Make the parent display flex and use justify-content center with align-items center.
+*/

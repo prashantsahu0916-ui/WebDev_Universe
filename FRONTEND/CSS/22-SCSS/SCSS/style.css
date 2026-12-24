@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- Compiled CSS: dono buttons ki style ek jaisi hai, background color kahin nahi hai!
+- Wajah SCSS me hai: button-style mixin $bg-color leta hai par use hi nahi karta.
+- main section h1 - nesting flat hua hai compiled output me.
+- sourceMappingURL aakhir me hai.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -51,3 +58,18 @@ main section h1 {
   cursor: pointer;
   font-size: 18px;
 }/*# sourceMappingURL=style.css.map */
+/*
+
+IMPORTANT CONCEPTS:
+- Compiled output reveals mixin bug: parameter unused, no background emitted.
+- Duplicated declarations for .blue1/.red2 from mixin expansion.
+- Descendant selectors from nesting.
+
+INTERVIEW QUESTIONS:
+Q1. How to debug missing button colors?
+A1. Inspect compiled CSS - no background property exists, so trace back to mixin definition.
+Q2. Does mixin duplication bloat CSS?
+A2. Yes, declarations repeat per include; acceptable for small patterns, extend/variables can reduce.
+Q3. What is outline: none risk?
+A3. Removes focus indicator; must provide alternative focus style for accessibility.
+*/

@@ -180,3 +180,18 @@ allReels.innerHTML = sum;
 // isLiked true hai to class banegi ri-heart-fill (bhara hua heart) aur color red,
 // isLiked false hai to class banegi ri-heart-line (khaali heart) aur color white.
 // Isliye liked reels ka heart poora laal dikhta hai, baaki ka khaali safed.
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Data-driven UI: reels array ke 10 object hi poori feed hain, HTML template ek hai.
+   - forEach har reel ke liye template literal se HTML banata hai aur sum string mein jodta hai, phir ek baar innerHTML lagta hai (baar-baar DOM chhune se tez).
+   - Ternary operator state ke hisaab se UI badalta hai: isFollowed par Follow/Unfollow, isLiked par bhara/laal ya khaali/safed heart.
+   - Abhi like/follow par click kaam nahi karta, sirf dikhawa hai; agla step event delegation se click handle karke data badalna aur dobara render karna hai.
+   Interview Questions:
+   Q1. Why build one big HTML string and set innerHTML once?
+   A. Updating the DOM once is faster and simpler than appending each reel separately and causing repeated layout work.
+   Q2. What is the ternary operator?
+   A. A short if-else expression, condition ? valueIfTrue : valueIfFalse, used here to pick Follow or Unfollow text.
+   Q3. How would you make the like button actually work?
+   A. Add a click listener, ideally with event delegation on the container, flip isLiked in the data, update likeCount, and re-render.
+*/

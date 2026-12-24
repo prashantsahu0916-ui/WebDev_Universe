@@ -1,3 +1,4 @@
+<!-- Mentor Notes: Async/Sync 04 - fetch API page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,18 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- script.js randomuser.me API se real network data fetch karta hai; internet chahiye. -->
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - fetch browser API hai, Node ke purane versions me nahi tha (Node 18+ me hai).
+  - Network tab me request aur response dekh sakte ho.
+  ================= Interview Questions =================
+  Q1. What does fetch return?
+  A1. fetch returns a Promise that resolves to a Response object; you then call response.json() which also returns a Promise.
+  Q2. When does fetch reject?
+  A2. Only on network failure or CORS-type errors; HTTP error statuses like 404 still resolve, so check response.ok.
+-->

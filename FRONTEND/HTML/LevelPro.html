@@ -1,4 +1,12 @@
 <!DOCTYPE html>
+<!--
+MENTOR NOTES (Hinglish):
+- TYPO FIX: <headr> ko <header> kiya; checkbox ids duplicate 'math' the, phy/chem kiye taaki label for se match karein.
+- Lists: ul (bullet), ol (number), nested list li ke andar.
+- Form: text/password/radio/checkbox/textarea; radio me same name = ek hi select, checkbox me multiple.
+- label for + input id jodne se label click par bhi input select hota hai.
+- Nested ol seedha ol ke andar hai - sahi tareeka li ke andar nested list hai.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,7 +14,7 @@
     <title>Document</title>
 </head>
 <body>
-    <headr></headr>
+    <header></header>
     <main>
        <!--LIST in html lists are used to represetn real life list data
        There are two types of list unordered (like in any points ) and ordered(like with proper unique number )--> 
@@ -68,10 +76,10 @@
          </label>
         
           <label for="phy">
-            <input type="checkbox" value="Physics" name="subject" id="math">Physics
+            <input type="checkbox" value="Physics" name="subject" id="phy">Physics
          </label>
           <label for="chem">
-            <input type="checkbox" value="Chemistry" name="subject" id="math">Chemistry
+            <input type="checkbox" value="Chemistry" name="subject" id="chem">Chemistry
          </label>
          <br>
          <textarea name="feedback"  id="101" placeholder="Plese give feedback here" rows="5"></textarea>
@@ -84,3 +92,19 @@
     <footer> </footer>
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Ordered/unordered/nested lists.
+- Form controls and name/value submission model.
+- Label-input association via for/id.
+- Radio group behaviour via shared name attribute.
+
+INTERVIEW QUESTIONS:
+Q1. Radio vs checkbox difference?
+A1. Radio allows one choice per name group; checkbox allows multiple independent choices.
+Q2. Why connect label with for/id?
+A2. Bigger click target and screen readers announce label for the input.
+Q3. What does form action do?
+A3. URL where form data is sent on submit; method defaults to GET.
+-->

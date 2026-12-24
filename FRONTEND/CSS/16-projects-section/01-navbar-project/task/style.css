@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- header/#navbar flex + space-between + align-items:center se logo left, links center, button right.
+- nav links ke beech gap hai, text-decoration:none se underline hati hai.
+- header par halka box-shadow hai taaki navbar page se alag dikhe.
+*/
 * {
   margin: 0;
   padding: 0;
@@ -49,3 +55,18 @@ header #nav-btn button {
   border: none;
   cursor: pointer;
 }
+
+/*
+Important Concepts:
+- Navbar flex layout
+- max-width container
+- Link reset styling
+
+Interview Questions:
+Q1. How is a navbar usually laid out with flexbox?
+    Ans: The header is display: flex with justify-content: space-between, so logo, links and button sit at opposite ends, and align-items: center aligns them vertically.
+Q2. Why remove text-decoration from nav links?
+    Ans: It removes the default underline so links look like clean menu items; hover styles can then give feedback.
+Q3. What semantic tag is good for navigation links?
+    Ans: The nav element, inside a header, tells browsers and screen readers this block is navigation.
+*/

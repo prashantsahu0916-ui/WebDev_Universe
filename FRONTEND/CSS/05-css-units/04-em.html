@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): em parent ke font-size se: parent 20px, child 3em = 60x60px. Parent font badla to child bhi badla - em compounding hota hai nested me. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -24,3 +25,16 @@
     </div>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- 1em = element/parent ka font-size (font-size property me parent ka, baaki properties me khud ka).
+- Nested elements me em multiply hota jata hai, isliye size predict karna mushkil ho sakta hai.
+- Default font-size 16px hai, to default 1em = 16px.
+
+Interview Questions:
+Q1. What is the em unit?
+A. It is relative to font size: 1em equals the current font size, so 3em at 20px font is 60px.
+Q2. Problem with em in nested elements?
+A. It compounds - each level multiplies the parent size, making final sizes hard to predict.
+===== End Mentor Notes ===== -->

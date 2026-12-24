@@ -15,6 +15,7 @@ body{
    background-image: url(https://plus.unsplash.com/premium_photo-1733514432670-ff1c8631bca6?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
    background-size: cover;
 }
+/* --x/--y ki shuru ki jagah (400px, 400px), JS mouse hilte hi inhe badal dega */
 :root{
     --x: 400px;
     --y:400px;
@@ -22,7 +23,20 @@ body{
 .box{
     height: 100%;
     width: 100%;
+    /* Torch effect: mouse par 150px ka saaf gola, bahar jaate-jaate ghana andhera */
     background: radial-gradient(150px at var(--x) var(--y) ,rgba(255,255,255,0) 0%, rgba(0, 0, 0, 0.908)120%); 
     
 
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - radial-gradient ka center var(--x) var(--y) hai, isliye gola mouse ke saath chalta hai.
+   - Transparent se dark tak ka gradient kinare ko soft banata hai, sakht gola nahi dikhta.
+   - Background photo body par cover hai, box sirf andheri parat hai.
+   Interview Questions:
+   Q1. What does radial-gradient do?
+   A. It creates a circular color transition from a center point outward, here from transparent to almost black.
+   Q2. Why define --x and --y in :root first?
+   A. So the gradient has a valid starting position before the mouse moves and JavaScript updates the variables.
+*/

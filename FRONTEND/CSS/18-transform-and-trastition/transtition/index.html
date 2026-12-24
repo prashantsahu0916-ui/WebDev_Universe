@@ -1,4 +1,9 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Hover me button: ::before layer neeche se bharti hai (width/height transition).
+- Button relative hai, ::before absolute - isiliye fill button ke andar hi rehti hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -51,3 +56,17 @@
     <button>Hover me</button>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- ::before hover fill
+- position relative parent + absolute layer
+
+Interview Questions:
+Q1. How does a hover fill effect with ::before work?
+    Ans: The ::before layer sits behind/inside the button with width 0, and on hover its width transitions to 100%, creating a fill sweep.
+Q2. Why does the button need position: relative for ::before fill?
+    Ans: So the absolutely positioned ::before is placed relative to the button, not the page.
+Q3. Why use overflow: hidden on such a button?
+    Ans: It clips the growing ::before layer to the button's rounded corners so it does not spill out.
+-->

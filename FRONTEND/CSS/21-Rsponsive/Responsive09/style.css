@@ -1,3 +1,9 @@
+/*
+MENTOR NOTES (Hinglish):
+- Sirf universal reset + html,body 100% hai - abhi koi responsive rule (media query) nahi likha.
+- box-sizing: border-box se padding width ke andar count hota hai, layout predictable rehta hai.
+- Aage yahan media queries / clamp / % units add honge.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -11,3 +17,18 @@ body {
   width: 100%;
   height: 100%;
 }
+/*
+
+IMPORTANT CONCEPTS:
+- Universal reset removes default margin/padding.
+- box-sizing: border-box model.
+- html,body height 100% enables full-height layouts.
+
+INTERVIEW QUESTIONS:
+Q1. Why use a CSS reset?
+A1. Browsers have different default margins; reset gives a consistent starting point.
+Q2. border-box vs content-box?
+A2. border-box includes padding and border in declared width; content-box adds them outside.
+Q3. What units help responsiveness?
+A3. %, rem, vw/vh, clamp(), and fr in grid, combined with media/container queries.
+*/

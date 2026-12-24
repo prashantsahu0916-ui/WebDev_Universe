@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- #car2 absolute + left:50% hai, isliye car3 uski jagah upar aa jata hai.
+- #box relative hai, isliye #small absolute usi box ke andar left:50px par rehta hai.
+- #small2 fixed hai (scroll par bhi chipka rahega), #sticky sticky + top:0 hai (parent khatm hone tak chipkega).
+*/
 * {
   margin: 0;
   padding: 0;
@@ -73,3 +79,18 @@ body {
   height: 200px;
   background-color: rgb(229, 17, 17);
 }
+
+/*
+Important Concepts:
+- position: static/relative/absolute/fixed/sticky
+- top/left/right sirf positioned element par kaam karte hain
+- Lambi height se scroll test karna
+
+Interview Questions:
+Q1. What is the difference between absolute and relative positioning?
+    Ans: Relative keeps the element in normal flow and offsets it from its own place; absolute removes it from flow and positions it against the nearest positioned ancestor.
+Q2. Against what is an absolutely positioned element placed if no ancestor is positioned?
+    Ans: It is placed against the initial containing block, effectively the page/viewport area.
+Q3. What does position: sticky do?
+    Ans: It behaves like relative until a scroll threshold such as top: 0 is reached, then it sticks within its parent until the parent scrolls past.
+*/

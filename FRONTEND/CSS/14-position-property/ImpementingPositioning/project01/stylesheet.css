@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- Ye generated @font-face file hai: Helvetica Now Display ke ~20 weight/style variants (Thin, Light, Bold, Italic...) register karti hai.
+- Har block me src ke multiple format (eot, woff2, woff, ttf) diye hain taaki purane-naye sab browser me font chale.
+- Note: index.html sirf style.css link karta hai, ye stylesheet.css link nahi hai - use karna ho to link add karna padega.
+*/
 @font-face {
     font-family: 'Helvetica Now Display';
     src: url('HelveticaNowDisplay-ThinIta.eot');
@@ -238,3 +244,17 @@
     font-style: normal;
 }
 
+/*
+Important Concepts:
+- @font-face src format fallback chain
+- font-weight/font-style matching: browser sahi variant khud chunta hai
+- local() se installed font pehle try hota hai
+
+Interview Questions:
+Q1. What is @font-face used for?
+    Ans: It registers a custom font file under a font-family name so CSS can use that font even if it is not installed on the user's system.
+Q2. Where must @import be placed in a CSS file?
+    Ans: @import rules must come before all other rules except @charset/@layer, otherwise the browser ignores the import.
+Q3. What is a font fallback stack?
+    Ans: It is a list like 'Helvetica', sans-serif; if the first font fails to load, the browser tries the next one.
+*/

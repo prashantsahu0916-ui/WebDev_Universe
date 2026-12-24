@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Positioning demo ka HTML: car1/2/3, box/small, box2/small2 (fixed), parent/child/sticky. Asli jaadu style.css me hai; neeche original Hinglish notes absolute/relative/fixed/sticky samjhate hain. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,7 +18,7 @@
     <div id="box2">
       <div id="small2"></div>
     </div>
-    < div id="parent">
+    <div id="parent">
       <div id="child">
         <h1>
           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae
@@ -65,3 +66,16 @@ jo upar utt jata hai usko move kar sakte hai using these -->
  sticky(fixed) ho jayega jab tak uss ka parent pura scorll na ho jaye jese hi uska parent prra scorll ho jayega bo sticky elemnt 
  bhi scroll ho jayega  but in position fixed bo esa nahi hota we hamesa ke liye fixed rehta hai 
  -->
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Position values: static (default), relative, absolute, fixed, sticky.
+- Absolute element normal flow se bahar nikal jata hai, uski jagah dusra element le leta hai.
+- Sticky parent ke andar chipakta hai, fixed screen par hamesha chipka rehta hai.
+
+Interview Questions:
+Q1. What are the position values in CSS?
+A. Static, relative, absolute, fixed, and sticky.
+Q2. Fixed vs sticky difference?
+A. Fixed stays relative to the viewport forever; sticky sticks only within its parent while scrolling.
+===== End Mentor Notes ===== -->

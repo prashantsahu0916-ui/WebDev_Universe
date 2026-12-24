@@ -1,0 +1,13 @@
+/* ===== MENTOR NOTES (EMPTY FILE) =====
+   NOTE: Ye file abhi EMPTY hai. Day_06 ke dusra pending DOM project ki styling yahan aayegi.
+   Baaki projects jaisa hi start hoga: universal reset, html/body 100%, phir card/layout ki styling.
+   Important Concepts:
+   - Universal reset (* margin/padding 0, box-sizing border-box) layout ko predictable banata hai.
+   - Flexbox se centering aur spacing hoti hai; position absolute overlay element ke liye hota hai.
+   - Transition lagane se JS ki style change smooth animate hoti hai.
+   Interview Questions:
+   Q1. Why do we write a CSS reset?
+   A. To remove default browser margins and paddings so the layout looks the same across browsers.
+   Q2. How do you center a card on the screen?
+   A. Make body display flex with justify-content center and align-items center, with height 100 percent or 100vh.
+*/

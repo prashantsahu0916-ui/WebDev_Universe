@@ -89,3 +89,18 @@ button.addEventListener("click", function () {
 // to grow 100 se aage bhi ja sakta hai. Sahi tareeka hai grow
 // 100 hote hi interval band karna.
 // ============================================================
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - setInterval baar-baar chalata hai (har num ms mein 1 percent), setTimeout ek baar der se chalata hai (num*100 ms par band).
+   - clearInterval(int) zaroori hai, warna grow 100 se aage badhta rahega.
+   - Random speed: num 50-99 ms, isliye har download ka total time alag hota hai.
+   - pointerEvents none download ke dauraan dobara click rokta hai, warna do interval chal padenge.
+   Interview Questions:
+   Q1. Difference between setInterval and setTimeout?
+   A. setTimeout runs a function once after a delay, setInterval runs it repeatedly every delay until cleared.
+   Q2. Why save the interval id in a variable?
+   A. Because clearInterval needs that id to stop the correct interval; without it you cannot stop it.
+   Q3. Is this a real download?
+   A. No, it only simulates progress with a timer; a real download would report actual bytes received from the network.
+*/

@@ -1,3 +1,4 @@
+/* Mentor note (Hinglish): car2 absolute (left:50%, flow se bahar), small absolute relative #box ke hisaab se, small2 fixed screen par, sticky top:0 par chipkega. Lambe 3000px box scroll demo ke liye hain. */
 * {
   margin: 0;
   padding: 0;
@@ -73,3 +74,20 @@ body {
   height: 200px;
   background-color: rgb(229, 17, 17);
 }
+
+/* ===== Mentor Notes =====
+Important Concepts:
+- position:absolute nearest positioned ancestor (relative parent) ke hisaab se lagta hai, warna page ke hisaab se.
+- top/left/right/bottom/z-index sirf positioned element par kaam karte hain, static par nahi.
+- relative element apni jagah se hilta hai lekin uski original jagah khaali rehti hai.
+- fixed viewport se chipka rehta hai scroll par bhi; sticky threshold (top:0) par chipakta hai parent khatm hone tak.
+- Folder naam box-sizing hai lekin ye file positioning ki hai; reset me border-box bhi hai.
+
+Interview Questions:
+Q1. How does position absolute work?
+A. It removes the element from normal flow and positions it relative to its nearest positioned ancestor.
+Q2. Why give the parent position relative?
+A. So the absolute child positions itself inside that parent instead of relative to the whole page.
+Q3. What is position sticky?
+A. The element scrolls normally until it reaches a threshold like top 0, then sticks within its parent.
+===== End Mentor Notes ===== */

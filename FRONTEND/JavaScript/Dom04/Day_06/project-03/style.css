@@ -27,10 +27,25 @@ background-color: white;
     width: 20px;
     border-radius: 50%;
     position: absolute;
+    /* mix-blend-mode difference: safed gol kaale par safed, safed text par kaala dikhega, rang ulta ho jata hai */
     mix-blend-mode: difference;
+    /* transition 0.25s: cursor mouse ke peeche halka sa lag karke smooth chalega */
     transition: all linear 0.25s;
 }
 h1{
+    /* 25vh = screen ki height ka 25%, isliye text bahut bada aur responsive hai */
     font-size: 25vh;
     font-weight: 900;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - mix-blend-mode: difference cursor ko background ke rang ka ulta dikhata hai, isliye text par rang badal jata hai.
+   - Transition ki wajah se cursor turant nahi kudta, peeche-peeche smooth aata hai.
+   - vh unit screen height se judi hai, badi screen par text aur bada hoga.
+   Interview Questions:
+   Q1. What does mix-blend-mode: difference do?
+   A. It blends the element color with what is behind it by difference, so white over black stays white and white over white turns black.
+   Q2. px vs vh units?
+   A. px is a fixed size, while vh is relative to viewport height, so 25vh scales with the screen.
+*/

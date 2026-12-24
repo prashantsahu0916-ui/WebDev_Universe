@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor Note: Ye sirf host page hai, asal Array practice script.js me hogi. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,6 +7,21 @@
     <title>Document</title>
   </head>
   <body>
+    <!-- body ke end me script: page pehle load, phir JS run hota hai -->
     <script src="script.js"></script>
   </body>
 </html>
+<!--
+Important Concepts:
+- External JS: <script src="script.js"> alag file ko page se jodta hai; HTML saaf rehta hai aur JS reuse hota hai.
+- Script placement: body ke end me rakhne se HTML elements pehle ban jate hain, JS ko DOM ready milta hai.
+- Attached file script.js abhi sirf IPO cycle note hai, Array code abhi likhna baki hai.
+
+Interview Questions:
+Q1. Why do we link an external JavaScript file instead of writing inline JS?
+A. External JS keeps HTML clean, can be reused across pages, and browsers can cache it for faster loading.
+Q2. Why is the script tag often placed at the end of body?
+A. So the HTML is parsed and displayed first, and the script can access DOM elements that already exist.
+Q3. What happens if the src path is wrong?
+A. The browser fails to load the file with a 404 in the console and none of that JavaScript runs.
+-->

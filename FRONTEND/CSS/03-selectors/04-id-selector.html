@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): ID selector hash (#) se: #t2 black/white, #t3 red. ID har element ki unique honi chahiye, ek page par ek ID sirf ek baar. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -23,3 +24,16 @@
     <h2 id="t3" class="text">this is number two</h2>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- ID selector: #idname - ek specific element ke liye.
+- ID unique rakho; duplicate ID invalid HTML hai aur JS getElementById confuse hoga.
+- Specificity (1,0,0) - class se bahut zyada, isliye styling me class prefer karte hain, ID JS/anchor ke liye.
+
+Interview Questions:
+Q1. What is an ID selector and its rule?
+A. It selects the element with that ID using a hash, and an ID must be unique on the page.
+Q2. Why prefer classes over IDs for styling?
+A. IDs have very high specificity, making overrides difficult; classes are reusable and easier to maintain.
+===== End Mentor Notes ===== -->

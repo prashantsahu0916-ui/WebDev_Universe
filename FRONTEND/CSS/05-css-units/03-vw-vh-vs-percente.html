@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Comparison: % wala child parent se bandha hai (comment me band), 50vh/50vw wala child screen (viewport) se - parent badlo, ye nahi badlega. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,7 +8,7 @@
     <style>
       .parent {
         height: 600px;
-        width: 400;
+        width: 400px;
         background-color: red;
       }
       /* .child {
@@ -30,3 +31,16 @@
 
 <!--in parcent child property edits according to parent but if child in vh or vw so it wil
 not change even we change parent property child remains according to view port-->
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- vw = viewport width ka 1%, vh = viewport height ka 1%; 50vw = aadhi screen width.
+- % parent-relative hai, vw/vh screen-relative - dono ka reference alag hai.
+- width:400 bina unit invalid tha, 400px fix kiya; bina unit sirf 0 chal sakta hai.
+
+Interview Questions:
+Q1. Difference between % and vw/vh?
+A. Percentage is relative to the parent element, while vw and vh are relative to the viewport size.
+Q2. What is 50vh?
+A. Half of the viewport height, whatever the screen size is.
+===== End Mentor Notes ===== -->

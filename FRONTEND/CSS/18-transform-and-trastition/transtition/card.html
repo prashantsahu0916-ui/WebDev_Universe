@@ -1,4 +1,9 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Ek div card center me; hover par background, shadow aur scale badalta hai.
+- transition div par lagi hai isliye hover change smooth hota hai, jhatke se nahi. scale:0.5 alag property hai, modern browser me chalti hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -39,3 +44,17 @@
     <div></div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- transition on base state, change on :hover
+- scale property vs transform: scale()
+
+Interview Questions:
+Q1. What is a CSS transition?
+    Ans: It animates a property change smoothly over a duration instead of changing instantly, for example on hover.
+Q2. Which properties are best to animate for performance?
+    Ans: Transform and opacity are cheapest because they avoid layout and paint recalculation in most cases.
+Q3. What is the difference between transition and animation?
+    Ans: A transition needs a trigger like hover and goes between two states; an animation runs keyframes and can loop on its own.
+-->

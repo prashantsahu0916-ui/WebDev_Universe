@@ -1,3 +1,4 @@
+<!-- Mentor Notes: Async/Sync 03 - async/await page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,18 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- script.js me wahi Promise hai lekin is baar async/await + try/catch se handle hota hai. -->
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - HTML sirf entry point hai; async behaviour pura script.js me hai.
+  - Console me 1 sec baad resolved ya rejected value dikhegi.
+  ================= Interview Questions =================
+  Q1. What does async/await do?
+  A1. It lets us write asynchronous Promise-based code in a synchronous-looking style; await pauses only that async function, not the whole thread.
+  Q2. Does await block the main thread?
+  A2. No. It suspends the async function and returns control to the event loop, so other code keeps running.
+-->

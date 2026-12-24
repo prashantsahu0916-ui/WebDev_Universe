@@ -1,3 +1,4 @@
+<!-- Mentor Notes: Async/Sync 02 - Promise page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,18 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- Ye page script.js load karta hai jisme Promise resolve/reject random number par depend karta hai. -->
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - Page par UI nahi hai; result sirf console me dikhega.
+  - Har refresh par naya random result aa sakta hai kyunki Math.random use hua hai.
+  ================= Interview Questions =================
+  Q1. What are the three states of a Promise?
+  A1. Pending, fulfilled (resolved), and rejected. Once settled, a Promise cannot change state.
+  Q2. Difference between callback and Promise?
+  A2. A Promise is an object representing a future value; it gives cleaner chaining and centralised error handling with catch, unlike nested callbacks.
+-->

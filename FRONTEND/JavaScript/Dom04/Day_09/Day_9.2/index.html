@@ -7,7 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- box poori screen par kaali parat hai, mouse ke aas-paas torch jaisa gola khulega (CSS gradient se) -->
     <div class="box"></div>
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Sirf ek khaali div hai; background photo body par hai aur box uske upar andhera gradient lagata hai.
+  - Mouse ki position JS CSS variables --x/--y mein daalta hai, gradient wahi se khulta hai.
+  Interview Questions:
+  Q1. How can one empty div create a spotlight effect?
+  A. With a radial-gradient that is transparent at the mouse position and dark elsewhere, layered over the background image.
+  Q2. Why does the div need full height and width?
+  A. So the dark overlay covers the whole screen and only the spotlight area reveals the image.
+-->

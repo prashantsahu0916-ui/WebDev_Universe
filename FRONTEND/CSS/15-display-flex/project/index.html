@@ -1,4 +1,9 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Instagram-style suggestion list: 6 .card, har card me photo, naam (Lisa Human, Rose Dosan...), username text aur Follow button.
+- Upar #suggestion heading hai; cards ko style.css flex-wrap se grid jaisa sajata hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -87,3 +92,17 @@
     </div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Reusable card component pattern
+- Same class .card repeat karna, ID sirf ek baar
+
+Interview Questions:
+Q1. What is the difference between justify-content and align-items in flexbox?
+    Ans: justify-content aligns items along the main axis, align-items aligns them along the cross axis; with flex-direction: row, main is horizontal and cross is vertical.
+Q2. What does flex-wrap: wrap do?
+    Ans: It lets flex items move to the next line when they do not fit, instead of shrinking or overflowing in one row.
+Q3. How do you center a div with flexbox?
+    Ans: Make the parent display: flex, then justify-content: center and align-items: center.
+-->

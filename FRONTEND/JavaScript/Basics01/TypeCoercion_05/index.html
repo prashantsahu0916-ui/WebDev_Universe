@@ -1,20 +1,21 @@
 <!DOCTYPE html>
+<!-- Mentor Note: Type conversion - String() se boolean/number ko string me badalna, typeof se verify. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Conversion</title>
     <script>
-        let result = true;
-        let sRes;
-        sRes = String(result);
-        let pi = 3.14;
+        let result = true; // boolean type
+        let sRes; // converted string yaha store hogi
+        sRes = String(result); // String(true) = "true" (string)
+        let pi = 3.14; // number type
         let sPi;
-        sPi = String(pi);
-        document.write(`result is  ${result} and ites type is ${typeof result}<br>`)
-         document.write(`sRes is  ${sRes} and ites type is ${typeof sRes}<br>`)
-         document.write(`pi is  ${pi} and ites type is ${typeof pi}<br>`)
-          document.write(`Spi is  ${sPi} and ites type is ${typeof sPi}<br>`)
+        sPi = String(pi); // String(3.14) = "3.14" (string)
+        document.write(`result is  ${result} and ites type is ${typeof result}<br>`) // boolean dikhega
+         document.write(`sRes is  ${sRes} and ites type is ${typeof sRes}<br>`) // string dikhega
+         document.write(`pi is  ${pi} and ites type is ${typeof pi}<br>`) // number dikhega
+          document.write(`Spi is  ${sPi} and ites type is ${typeof sPi}<br>`) // string dikhega
 
     </script>
 </head>
@@ -22,3 +23,18 @@
     
 </body>
 </html>
+<!--
+Important Concepts:
+- Explicit conversion: hum khud String(), Number(), Boolean() se type badalte hain - ye file wahi dikhati hai.
+- Type coercion (implicit): JS khud type badal deta hai, jaise "5" + 2 = "52" (string) par "5" - 2 = 3 (number).
+- Value same dikh sakti hai par type alag hota hai: true (boolean) vs "true" (string) - typeof se hi pata chalta hai.
+- Template literal me ${typeof result} jaise expression bhi seedha likh sakte hain.
+
+Interview Questions:
+Q1. What is type coercion in JavaScript?
+A. It is the automatic conversion of a value from one type to another by JavaScript, for example "5" + 2 becomes "52".
+Q2. How do you explicitly convert a value to a string?
+A. By using the String() function, for example String(3.14) gives "3.14".
+Q3. What is the difference between explicit conversion and coercion?
+A. Explicit conversion is done by the developer using functions like String() or Number(), while coercion is done automatically by JavaScript during operations.
+-->

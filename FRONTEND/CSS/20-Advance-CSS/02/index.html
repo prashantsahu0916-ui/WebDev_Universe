@@ -1,5 +1,12 @@
 <!doctype html>
-< lang="en">
+<!--
+MENTOR NOTES (Hinglish):
+- TYPO FIX: '< lang="en">' me html tag gayab tha, '<html lang="en">' kiya aur missing </html> joda.
+- Remix Icon CDN link se ri-heart-3-fill icon aata hai - internet bina icon nahi dikhega.
+- img ka alt khaali hai; accessibility ke liye meaningful alt hona chahiye.
+- 'image copy.png' me space hai - file name me space URL me %20 ban jata hai, avoid karo.
+-->
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,3 +24,19 @@
     <p>I love youuu nandiniii   !!...</p>
   </div>
 </body>
+</html>
+<!--
+
+IMPORTANT CONCEPTS:
+- CDN stylesheet for icon font (Remix Icon); icon used via <i class=ri-...>.
+- Card structure: image + heading + paragraph inside .box.
+- Alt text importance for screen readers and broken images.
+
+INTERVIEW QUESTIONS:
+Q1. What is a CDN and why use it for icons/fonts?
+A1. A content delivery network serves files from nearby servers; it saves hosting and often caches across sites.
+Q2. Why is empty alt sometimes correct?
+A2. For purely decorative images, alt='' lets screen readers skip them; informative images need descriptive alt.
+Q3. What breaks if the html tag is missing?
+A3. Browsers error-correct, but lang, semantics and predictable parsing are lost; validators flag it.
+-->

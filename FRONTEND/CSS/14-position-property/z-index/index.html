@@ -1,4 +1,8 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Do box (#box1, #box2) overlap karne ke liye banaye gaye hain, asal magic style.css ke z-index me hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -11,3 +15,17 @@
     <div id="box2">box2</div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Overlap ke liye positioned elements
+- DOM order vs z-index
+
+Interview Questions:
+Q1. When does z-index work?
+    Ans: z-index mainly works on positioned elements (relative, absolute, fixed, sticky) and flex/grid items; on a static element it usually has no effect.
+Q2. What is a stacking context?
+    Ans: It is a group of elements painted together; z-index values compete inside the same stacking context, not globally across the page.
+Q3. Two overlapping boxes: which one comes on top by default?
+    Ans: Without z-index, the element later in the DOM generally paints on top; a higher z-index on a positioned element brings it forward.
+-->

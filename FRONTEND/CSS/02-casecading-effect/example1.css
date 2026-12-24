@@ -1,4 +1,18 @@
+/* Mentor note (Hinglish): Ye external CSS hai: h3 ko purple background + white text. HTML me link tag se judti hai, alag file = reuse easy. */
 h3 {
   background-color: purple;
-  color: while;
+  color: white;
 }
+
+/* ===== Mentor Notes =====
+Important Concepts:
+- External CSS: style alag .css file me, <link rel=stylesheet> se connect hoti hai; bade project me yahi recommended hai.
+- Element selector h3 saare h3 par lagta hai.
+- Galat value (while) browser ignore kar deta hai, baaki declarations chalti hain - CSS error par rukti nahi.
+
+Interview Questions:
+Q1. What is external CSS and why is it preferred?
+A. External CSS is written in a separate .css file linked with the link tag. It is preferred because one file can style many pages, it is cacheable, and it keeps HTML clean.
+Q2. What happens if a CSS value is invalid?
+A. The browser ignores only that declaration and applies the rest; CSS does not stop rendering.
+===== End Mentor Notes ===== */

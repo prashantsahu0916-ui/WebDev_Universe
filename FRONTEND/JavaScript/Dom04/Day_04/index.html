@@ -9,10 +9,12 @@
 <body>
     <div class="card">
         <p>Click on the Button below to download <span>song.mp3</span> file</p>
+        <!-- outer = khaali track, inner = bhara hua hissa jiski width JS 0% se 100% karega -->
         <div class="outer">
             <div class="inner"></div>
         </div>
         <div class="bottom">
+            <!-- h1 mein percentage number, button dabane par download shuru -->
             <h1>0%</h1>
             <button id="btn">Download</button>
 
@@ -21,3 +23,15 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Progress bar do div se banta hai: outer track aur inner fill, fill ki width hi progress dikhati hai.
+  - Percentage text (h1) aur bar width dono ek hi JS variable grow se update hote hain.
+  Interview Questions:
+  Q1. How is a progress bar usually built in HTML/CSS?
+  A. An outer container div with an inner div whose width percentage grows; JavaScript updates that width over time.
+  Q2. Why keep the percentage text separate from the bar?
+  A. So the user gets both a visual fill and an exact number, and both can be updated from the same value.
+-->

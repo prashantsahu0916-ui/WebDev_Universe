@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Mentor Note: prompt() user se input leta hai; dusra argument default text hota hai. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,11 +7,11 @@
     <title>prompt</title>
 </head>
 <script>
-    let username;
-    username = prompt("Enter user name");
-     document.write(`hello ${username}`);
+    let username; // pehle declare, value baad me milegi
+    username = prompt("Enter user name"); // user jo type karega wo string me aayega, Cancel par null
+     document.write(`hello ${username}`); // template literal: ${} ke andar variable ki value aa jati hai
   
-    prompt("this is defult text " ," Iam");
+    prompt("this is defult text " ," Iam"); // dusra argument input box me pehle se bhara (default) text hai
     
    
 </script>
@@ -19,3 +20,17 @@
 
 </body>
 </html>
+<!--
+Important Concepts:
+- prompt(message, default): input box dikhata hai; OK par typed string return hoti hai, Cancel par null.
+- prompt hamesha string deta hai, number chahiye to Number() se convert karna padta hai.
+- Template literal (backtick) me ${username} se variable seedha string ke andar likh sakte hain.
+
+Interview Questions:
+Q1. What does prompt() return?
+A. It returns the text entered by the user as a string, or null if the user clicks Cancel.
+Q2. What is the second argument of prompt()?
+A. It is the default value pre-filled in the input box, which the user can edit.
+Q3. How do you get a number from prompt()?
+A. Convert the returned string using Number() or parseInt(), because prompt always returns a string.
+-->

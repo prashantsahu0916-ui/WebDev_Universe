@@ -12,6 +12,7 @@ html, body {
 }
 body {
     font-family: 'Poppins', sans-serif;
+    /* overflow hidden: kinare par bane div se scrollbar nahi aayega */
     overflow: hidden;
 }
 main {
@@ -32,6 +33,7 @@ button {
     border: none;
     border-radius: 5px;
     font-weight: 500;
+    /* z-index 1 + position relative: button hamesha bane hue divs ke upar rahega, click milega */
     z-index: 1;
      position: relative;
 
@@ -39,3 +41,15 @@ button {
 button:active {
     scale: 0.95;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - JS wale div absolute hain, isliye wo button ke upar aa sakte hain; z-index button ko upar rakhta hai.
+   - body overflow hidden random position wale divs se page scroll hone se rokta hai.
+   - main flex center button ko beech mein rakhta hai.
+   Interview Questions:
+   Q1. What does z-index do and when does it work?
+   A. It controls stacking order of overlapping elements, and it works on positioned elements like relative or absolute.
+   Q2. Why use overflow hidden on body here?
+   A. To stop absolutely positioned papers near the edges from creating scrollbars.
+*/

@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- .main flex row hai, cards flex-shrink:0 se sikudte nahi, overflow se scroll hote hain; scrollbar chhupaya hai.
+- .bottom bar absolute hai card ke neeche, .card:hover .bottom par hover me upar slide/transform hota hai.
+- Heading me gradient text: background-clip:text + transparent fill. Fix: font-weight:200px -> 200.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -58,7 +64,7 @@ body {
 h1 {
   text-align: center;
   color: rgb(8, 42, 8);
-  font-weight: 200px;
+  font-weight: 200;
 }
 #name {
   width: 100%;
@@ -80,3 +86,19 @@ h1 {
   -webkit-background-clip: text;
   -webkit-text-stroke: 2px black;
 }
+
+/*
+Important Concepts:
+- Horizontal scroll strip, flex-shrink: 0
+- Hover reveal with transform/transition
+- Gradient text trick
+- ::-webkit-scrollbar chhupana
+
+Interview Questions:
+Q1. What is a CSS transition?
+    Ans: It animates a property change smoothly over a duration instead of changing instantly, for example on hover.
+Q2. Which properties are best to animate for performance?
+    Ans: Transform and opacity are cheapest because they avoid layout and paint recalculation in most cases.
+Q3. What is the difference between transition and animation?
+    Ans: A transition needs a trigger like hover and goes between two states; an animation runs keyframes and can loop on its own.
+*/

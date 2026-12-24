@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+MENTOR NOTES (Hinglish):
+- Teen color boxes (red/blue/green) + ek khaali .anchor div jo highlight overlay banega.
+- Har box par do classes hain: color class + common .box class - reusable pattern hai.
+- .anchor div khaali hai kyunki uska kaam sirf position/size lena hai CSS se.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -13,3 +19,18 @@
     <div class="anchor"></div>
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Multiple classes on one element combine common (.box size) and specific (.red color) styles.
+- Overlay element pattern: empty div positioned over others.
+- DOM order affects stacking when z-index is auto.
+
+INTERVIEW QUESTIONS:
+Q1. Why use two classes instead of one per box?
+A1. Shared properties live in .box once; color classes only set what differs - less repetition, easier changes.
+Q2. What is stacking order without z-index?
+A2. Later elements in the DOM paint above earlier ones (for positioned elements).
+Q3. Div vs semantic tags here?
+A3. These are pure visual boxes with no meaning, so div is appropriate.
+-->

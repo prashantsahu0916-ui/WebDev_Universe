@@ -171,3 +171,19 @@ btn1.addEventListener("click", function () {
 // nahi karta, random team aati hai. Asli guess ke liye user ko
 // pehle team chunni hogi, ye agla step hai.
 // ============================================================
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Array of objects: har team ek object hai (team, primaryColor, secondaryColor), random index se ek team chuni jati hai.
+   - Scope: change variable dono listener ke bahar hai, isliye Change aur Confirm dono use kar sakte hain.
+   - Null check pehle: Change dabaye bina Confirm dabaye to change null hai, pehle wahi handle hota hai.
+   - Object comparison: winner == change reference se match hota hai kyunki dono arr ke ek hi object ko point karte hain.
+   - NOTE: comment mein result top 68% likha hai lekin code mein top 10% hai, code wala hi chalega.
+   Interview Questions:
+   Q1. How do you pick a random item from an array?
+   A. Use arr[Math.floor(Math.random() * arr.length)], which gives a random valid index from 0 to length minus 1.
+   Q2. Why is the change variable declared outside both event listeners?
+   A. Because both handlers need to share it; a variable declared inside one function is not visible in the other due to scope.
+   Q3. What is a template literal?
+   A. A backtick string where ${} inserts variable values directly, like building the gradient with team colors here.
+*/

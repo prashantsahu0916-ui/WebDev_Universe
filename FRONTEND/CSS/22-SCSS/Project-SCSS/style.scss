@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- Nesting: main ke andar section likha hai, compile hoke 'main section' banta hai.
+- // wali comment SCSS me chalti hai, compiled CSS me gayab ho jati hai.
+- hover par flex-grow 2 + cubic-bezier transition = smooth expanding gallery.
+- @import se Bebas Neue font; h1 outline text ke liye text-stroke.
+*/
 /* Universal Reset */
 @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
 * {
@@ -58,3 +65,19 @@ h1 {
   font-family: "Bebas Neue", sans-serif;
   letter-spacing: 8px;
 }
+/*
+
+IMPORTANT CONCEPTS:
+- SCSS nesting mirrors HTML hierarchy, reduces selector repetition.
+- Single-line // comments are SCSS-only, stripped in output.
+- cubic-bezier easing customizes transition speed curve.
+- nth-child background images per panel.
+
+INTERVIEW QUESTIONS:
+Q1. What is SCSS nesting and its risk?
+A1. Writing child rules inside parent rules; over-nesting creates overly specific selectors and bloat.
+Q2. SCSS vs Sass syntax?
+A2. SCSS uses braces/semicolons like CSS; indented Sass uses whitespace. SCSS is a superset of CSS.
+Q3. Why compile SCSS?
+A3. Browsers cannot parse variables/nesting/mixins; compiler outputs plain CSS.
+*/

@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- .balls:has(.green): jis row ke andar green ball hai uska background pink - parent ko child dekh kar style kiya.
+- border-radius: 50% square ko circle banata hai (height=width zaroori).
+- justify-content: space-around balls ke aas-paas barabar space deta hai.
+- .ball ka default background dark red hai, color classes use override karti hain (baad me likhi hain).
+*/
 /* Universal Reset */
 * {
     margin: 0;
@@ -46,3 +53,19 @@ body{
     background-color: pink;
    
 }
+/*
+
+IMPORTANT CONCEPTS:
+- :has() parent selector - style container based on contents, no JS needed.
+- Cascade order: equal specificity, later rule wins (.red/.blue/.green after .ball).
+- Flex column body + row containers; gap spacing.
+- Circle via border-radius 50% on equal width/height.
+
+INTERVIEW QUESTIONS:
+Q1. Give a real use of :has().
+A1. Highlighting a form group when its input is invalid, or a card when it contains an image.
+Q2. How is specificity calculated for :has()?
+A2. The pseudo-class takes the specificity of its most specific argument.
+Q3. space-around vs space-between?
+A3. space-around gives half-size spaces at edges; space-between puts first/last flush to edges.
+*/

@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- .hero-wrapper flex hai: #left text column (flex-direction:column, gap) aur #right image side by side.
+- #btn1 filled primary button, #btn2 halka secondary - user ki aankh pehle primary par jati hai.
+- Heading ke span ko alag rang diya hai highlight ke liye.
+*/
 * {
   margin: 0;
   padding: 0;
@@ -87,3 +93,18 @@ nav a {
 .hero-wrapper #right img {
   height: 600px;
 }
+
+/*
+Important Concepts:
+- Two-column hero with flex
+- CTA hierarchy
+- max-width + centering
+
+Interview Questions:
+Q1. What is a hero section?
+    Ans: It is the first prominent section of a page with a headline, short text and call-to-action buttons, designed to grab attention.
+Q2. Why use max-width with margin auto in a hero wrapper?
+    Ans: It limits line length on wide screens and centers the content, keeping the layout readable.
+Q3. How do two CTA buttons differ visually?
+    Ans: Usually the primary button has a filled background and the secondary is outlined or plain, guiding the user to the main action.
+*/

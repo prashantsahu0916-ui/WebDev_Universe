@@ -1,3 +1,4 @@
+<!-- Mentor Notes: JS Advance 02 - Getter/Setter page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,18 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- script.js me Animal class ke getter/setter se age validation hota hai. -->
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - Page khali hai, output console me a1._age print hoga.
+  - Setter validation ki wajah se negative age set nahi hogi.
+  ================= Interview Questions =================
+  Q1. What are getters and setters?
+  A1. Special methods that run when a property is read or assigned, letting you validate or compute values while using normal property syntax.
+  Q2. Why use a backing field like _age?
+  A2. To avoid infinite recursion: inside set age, assigning this.age would call the setter again, so the value is stored in _age.
+-->

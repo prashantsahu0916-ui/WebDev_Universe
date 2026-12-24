@@ -25,6 +25,7 @@ body{
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    /* overflow hidden: udta heart card se bahar dikhai nahi dega. NOTE: .card mein position relative nahi hai, isliye absolute heart card ke bajaye screen ke center se hisaab lega */
     overflow: hidden;
 
 }
@@ -38,6 +39,7 @@ body{
 .card h1{
     font-size: 70px;
 }
+/* Heart shuru mein chhupa: opacity 0, scale 0, -60deg tedha. JS inhi values ko badalta hai */
 .card i{
     position: absolute;
     top: 50%;
@@ -45,10 +47,24 @@ body{
     font-size: 120px;
     background: url(https://t4.ftcdn.net/jpg/06/55/50/69/360_F_655506911_1p13PsGKM93SuCePkLUcd75TW1Bzu4jg.jpg);
     background-size: cover;
+    /* background-clip text + transparent color: photo sirf heart ke shape ke andar dikhti hai */
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
     transform: translate(-50%, -50%) scale(0) rotate(-60deg); 
+    /* transition 0.4s: JS ki har style change smooth animate hogi, cubic-bezier bounce wala feel deta hai */
     transition: all cubic-bezier(.65,1,.77,1.44) 0.4s;
     opacity: 0;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Starting state CSS mein hai (chhupa heart), JS sirf nayi values deta hai, transition beech ka animation banata hai.
+   - background-clip: text se image text/icon ke shape mein clip hoti hai, color transparent rakhna padta hai.
+   - Absolute heart ke liye parent par position relative hona chahiye, yahan .card mein wo missing hai.
+   Interview Questions:
+   Q1. What does the transition property do?
+   A. It animates property changes over a duration instead of applying them instantly, for example transform and opacity here.
+   Q2. How do you center an absolutely positioned element?
+   A. Set top and left to 50 percent, then transform translate(-50%, -50%) to shift it back by half its own size.
+*/

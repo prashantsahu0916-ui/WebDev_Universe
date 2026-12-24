@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- #box1 par teen transform ek ke baad ek likhe hain - CSS me sirf aakhri wala jeetega, pehle do override ho jayenge. Teeno ek saath chahiye to ek hi transform me likho.
+- translateX/Y % apne size ke hisab se move karta hai - tumhare comments sahi hain.
+- Fix: translate(20% 10%) me comma missing tha, translate(20%, 10%) kiya. #box2 ki koi styling nahi hai.
+*/
 * {
   padding: 0;
   margin: 0;
@@ -17,6 +23,21 @@ body {
   /* khud ki positon se x direction se khud ke size ka 50 persannt move ho jayega x direction me  */
   transform: translateY(50%);
   /*khud ki position se y direction me 50 percent move*/
-  transform: translate(20% 10%);
+  transform: translate(20%, 10%);
   /*dono direction me*/
 }
+
+/*
+Important Concepts:
+- translate vs position offset
+- Declaration override (cascade, last wins)
+- % in translate = own size
+
+Interview Questions:
+Q1. What does transform: translate(50%, 50%) do?
+    Ans: It moves the element by 50% of its own width horizontally and 50% of its own height vertically.
+Q2. Does transform affect layout of other elements?
+    Ans: No, transforms are visual only; the element's original space in layout stays, so siblings do not move.
+Q3. What happens if transform is declared three times in one rule?
+    Ans: Only the last declaration wins; earlier ones are overridden, so combine functions in one transform value.
+*/

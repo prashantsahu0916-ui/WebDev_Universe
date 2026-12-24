@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Do cheezein: h1,h2,h3,h4,h5 grouping (sab white) aur * universal (sabka background red). Baad wala h5 rule black karke override dikhata hai. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -31,3 +32,16 @@
     <h5>WE can override like this</h5>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Grouping selector comma se kai selectors ko ek style deta hai - ye universal selector nahi hai, * asal universal hai.
+- * ki specificity zero hai, isliye h5 ka apna color rule aaram se jeet gaya.
+- Same specificity par baad wala rule jeet-ta hai.
+
+Interview Questions:
+Q1. Difference between grouping and universal selector?
+A. Grouping lists specific selectors separated by commas; the universal selector asterisk targets every element.
+Q2. Why did the later h5 rule win?
+A. Both rules target h5 with equal specificity, so the later one in source order wins.
+===== End Mentor Notes ===== -->

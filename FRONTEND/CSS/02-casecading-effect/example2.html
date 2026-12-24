@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Ek hi h1 par teeno CSS: external black, internal purple (link ke baad), inline yellow/aqua. Result yellow - inline jeeta. Neeche wale original notes bhi yahi samjhate hain. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -29,7 +30,18 @@ the inline css will be override  and sow inline css properties
  css properties
 
 note. inline overrides in everthing so it is a recommendation to don't use inline 
-most recommended is external 
+most recommended is external
+-->
 
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Inline > internal/external (same element, same property).
+- Internal vs external: order matter karta hai, type nahi.
+- Recommendation: external use karo, inline sirf majboori me.
 
-    
+Interview Questions:
+Q1. Explain the cascade in CSS.
+A. When multiple rules target the same element and property, the browser decides by origin and importance, then specificity, then source order - the later rule wins if everything else is equal.
+Q2. Why should inline CSS be avoided?
+A. It has very high priority, cannot be reused, and makes maintenance hard because styles are scattered in the HTML.
+===== End Mentor Notes ===== -->

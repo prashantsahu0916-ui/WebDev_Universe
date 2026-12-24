@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+MENTOR NOTES (Hinglish):
+- Teen .balls rows, har row me 3 .ball - :has() demo ke liye data hai.
+- Dhyaan do: pehli aur teesri row me green ball hai, dusri me nahi - CSS isi par react karega.
+- Ball ka color alag class (red/blue/green) se aata hai, shape .ball se.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -24,3 +30,18 @@
      </div>
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Parent-child structure enabling :has() relational selector demo.
+- Reusable component classes: container .balls, item .ball, modifier color classes.
+- Class naming consistency makes CSS predictable.
+
+INTERVIEW QUESTIONS:
+Q1. What is the :has() selector?
+A1. A relational pseudo-class that styles a parent/ancestor based on its descendants - often called the parent selector.
+Q2. Why separate .ball and .green classes?
+A2. Separation of structure/shape from variation; any ball can take any color.
+Q3. Specificity of .balls:has(.green)?
+A3. It includes the specificity of its argument, so it beats a plain .balls rule.
+-->

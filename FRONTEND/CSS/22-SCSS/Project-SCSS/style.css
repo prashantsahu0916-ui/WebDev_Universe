@@ -1,3 +1,11 @@
+/*
+MENTOR NOTES (Hinglish):
+- Ye compiled CSS hai style.scss se - haath se edit mat karo, SCSS badlo aur recompile karo.
+- main section:hover flex-grow 1 se 2 - hover wala panel dusro se dugna chauda hota hai, transition se smooth.
+- nth-child(1..5) har panel ko alag background image deta hai.
+- h1: color transparent + -webkit-text-stroke red = sirf outline wala bada text.
+- Aakhir me sourceMappingURL comment compiled file ko SCSS se jodta hai (DevTools ke liye).
+*/
 /* Universal Reset */
 @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
 * {
@@ -59,3 +67,19 @@ h1 {
   font-family: "Bebas Neue", sans-serif;
   letter-spacing: 8px;
 }/*# sourceMappingURL=style.css.map */
+/*
+
+IMPORTANT CONCEPTS:
+- Compiled output: nesting flattened to main section, main section:hover etc.
+- flex-grow ratio distribution of free space; animating flex-grow for accordion gallery.
+- background-size: cover + center crop.
+- Text stroke outline text effect; Google Font Bebas Neue via @import.
+
+INTERVIEW QUESTIONS:
+Q1. How does flex-grow distribute space?
+A1. Free space is divided in proportion to grow factors; hover panel with 2 gets double share.
+Q2. What does background-size: cover do?
+A2. Scales image to fully cover box, cropping overflow, preserving aspect ratio.
+Q3. What is a source map?
+A3. It maps compiled CSS back to original SCSS lines so DevTools shows source locations.
+*/

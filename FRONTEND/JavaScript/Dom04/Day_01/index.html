@@ -7,9 +7,25 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- h1 = counter ki value, shuru mein 0. JS isi ka text badlega -->
     <h1>0</h1>
+    <!-- id="inc" / id="dec" se JS dono button ko alag pehchanega -->
     <button id="inc">Increase</button>
     <button id="dec">Decrease</button>
+    <!-- script body ke end mein, taaki upar ke element pehle ban jayein, phir JS unhe dhoondhe -->
     <script src="script.js"></script>
   </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - DOM structure: ek h1 (value) + do button (Increase/Decrease), teeno ko JS id/tag se pakadta hai.
+  - id unique hoti hai, isliye #inc aur #dec se exact button milta hai.
+  - Script ko body ke end mein rakhne se element pehle parse ho jate hain, querySelector null nahi deta.
+  Interview Questions:
+  Q1. Why is the script tag placed at the end of the body?
+  A. So the browser parses the HTML elements first; then JavaScript can find them with querySelector instead of getting null.
+  Q2. What is the difference between id and class in HTML?
+  A. An id is unique for one element, while a class can be reused on many elements for shared styling or selection.
+-->

@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Priority demo: h1 par tag (red) vs #t1 (aquamarine) - ID jeeta. Inline style ID ko bhi hara deta hai. Order yaad rakho: inline > ID > class > tag. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -37,3 +38,16 @@
     <h5>inline -- id -- class -- tag</h5>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Specificity order: inline style > ID > class/attribute/pseudo-class > element > universal.
+- Note: yahan class='test1' hai lekin CSS me .test hai, isliye class rule lag hi nahi raha - naam exact match hona chahiye.
+- !important sabko override karta hai, lekin use avoid karna chahiye.
+
+Interview Questions:
+Q1. What is specificity in CSS?
+A. It is the weight given to a selector to decide which rule wins: inline styles weigh most, then IDs, then classes, then element names.
+Q2. ID vs class on the same element - which wins?
+A. The ID wins because one ID has higher specificity than any number of classes in normal comparison.
+===== End Mentor Notes ===== -->

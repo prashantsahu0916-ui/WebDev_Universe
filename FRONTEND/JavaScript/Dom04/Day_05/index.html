@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<!-- NOTE: dono link head ke bahar likhe hain, browser phir bhi laga leta hai, sahi jagah head ke andar hai -->
 <link rel="stylesheet" href="style.css">
 <link
   href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
@@ -15,9 +16,23 @@
         <img src="https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Team Image">
         <h1> Zara Ali Khan</h1>
         <p>double click to like</p>
+            <!-- Remix Icon ka heart, shuru mein CSS se chhupa hai, double click par JS dikhayega -->
       <i class="ri-poker-hearts-fill"></i>
 
     </div>
 <script src="script.js"></script>   
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Card mein img, naam, hint text aur heart icon hai; heart alag element hai jo photo ke upar absolute aata hai.
+  - Remix Icon CDN se icon font aata hai, class ri-poker-hearts-fill heart ka shape deti hai.
+  - Double click img par lagega, isliye JS img ko select karta hai.
+  Interview Questions:
+  Q1. What is a CDN link in HTML?
+  A. It loads a library or font, like Remix Icons here, from an external server instead of a local file.
+  Q2. Why should link tags be inside head?
+  A. Head holds metadata and resources; browsers tolerate link outside head but it is invalid structure and can cause a flash of unstyled content.
+-->

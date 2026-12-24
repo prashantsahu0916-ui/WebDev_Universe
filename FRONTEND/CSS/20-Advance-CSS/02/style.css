@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- @property --rotate: custom property ko <angle> type diya, tabhi gradient angle smoothly animate hota hai.
+- Trick: do backgrounds - padding-box par black, border-box par conic-gradient; transparent border se gradient border jaisa dikhta hai.
+- Animation paused hai, hover par running + border-width 5px + glow - isliye hover par rotating border dikhta hai.
+- color do baar likha hai (whitesmoke phir white) - baad wala jeet-ta hai.
+*/
 /* Universal Reset */
 * {
     margin: 0;
@@ -70,3 +77,19 @@ body{
     border-radius: 10px;
  
 }
+/*
+
+IMPORTANT CONCEPTS:
+- @property registers a custom property with syntax/initial-value so it becomes animatable (discrete vs interpolable).
+- conic-gradient(from var(--rotate), ...) rotating gradient border technique with background-clip via padding-box/border-box layers.
+- animation-play-state paused/running controlled by :hover.
+- transition on .box smooths hover changes like border-width and shadow.
+
+INTERVIEW QUESTIONS:
+Q1. Why can't a normal CSS variable animate in a gradient?
+A1. Unregistered custom properties are treated as discrete values; @property with a typed syntax makes them interpolable.
+Q2. How does the gradient-border trick work?
+A2. An inner solid background clipped to padding-box covers the centre, while a gradient clipped to border-box shows only under the transparent border.
+Q3. animation-play-state use case?
+A3. Pausing an animation on hover, or starting it only on hover as done here.
+*/

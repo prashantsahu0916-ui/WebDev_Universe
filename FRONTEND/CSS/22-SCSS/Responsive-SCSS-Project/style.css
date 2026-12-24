@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- Compiled CSS hai - asal source style.scss hai, ye haath se edit nahi karna.
+- clamp(14px, 1.5vw, 18px): font-size screen ke saath badhta hai par 14-18px ke beech bandha hai.
+- @media (min-width: 900px): badi screen par column layout row ban jata hai - mobile-first approach.
+- Compiled file me nesting flat ho gayi: main section.view1 .bottom .text h1 jaise lambe selectors.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -168,3 +175,19 @@ main section.view3 .bottom {
     font-size: 1rem;
   }
 }/*# sourceMappingURL=style.css.map */
+/*
+
+IMPORTANT CONCEPTS:
+- Mobile-first responsive: base column layout, min-width media query switches to row.
+- clamp() fluid typography with min/preferred/max.
+- rem units scale with root font-size set via clamp on html.
+- Compiled selectors show nesting expansion.
+
+INTERVIEW QUESTIONS:
+Q1. Explain clamp(14px, 1.5vw, 18px).
+A1. Font size is 1.5vw but never below 14px or above 18px - fluid with limits.
+Q2. min-width vs max-width media queries?
+A2. min-width applies at/above breakpoint (mobile-first); max-width applies at/below (desktop-first).
+Q3. Why edit SCSS not compiled CSS?
+A3. Next compile overwrites CSS, losing manual edits.
+*/

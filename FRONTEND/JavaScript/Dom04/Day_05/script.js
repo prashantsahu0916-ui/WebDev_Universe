@@ -69,3 +69,16 @@ img.addEventListener("dblclick", () => {
 // likhna, warna heart card ke center mein nahi, screen ke
 // center mein aayega.
 // ============================================================
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - dblclick event double click pakadta hai; JS sirf style badalta hai, animation CSS transition karta hai.
+   - setTimeout ki chain timeline banati hai: 0ms dikhao, 800ms upar udao, 1000ms gayab, 1200ms reset.
+   - Transform ke teen hisse: translate jagah, scale size, rotate ghumav.
+   - Reset step zaroori hai warna agli baar heart wapas nahi aayega.
+   Interview Questions:
+   Q1. How does the heart animation actually move if JS only sets styles?
+   A. JavaScript changes opacity and transform values, and the CSS transition property animates between the old and new values smoothly.
+   Q2. What is the dblclick event?
+   A. It fires when the user clicks the same element twice quickly, like double-tapping a photo to like it on Instagram.
+*/

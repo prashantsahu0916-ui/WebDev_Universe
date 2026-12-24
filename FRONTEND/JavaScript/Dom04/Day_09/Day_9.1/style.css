@@ -12,14 +12,27 @@ html, body {
     height: 100%;
 }
 body{
+    /* Kaala background + hara text = Matrix wala look */
     background-color: black;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 p{
+    /* Chamkeela hara rang, bade bold akshar taaki scramble saaf dikhe */
     color: rgb(9, 189, 9);
     font-size: 4rem;
     font-weight: bold;
 
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Body flex center text ko screen ke beech rakhta hai.
+   - Rang aur size hi Matrix feel dete hain; animation poora JS se hai, CSS mein koi keyframes nahi.
+   Interview Questions:
+   Q1. How is the text centered here?
+   A. Body is display flex with justify-content and align-items center, and body height is 100 percent.
+   Q2. rem vs px for font-size?
+   A. rem is relative to the root font size and scales with user settings, px is fixed.
+*/

@@ -1,17 +1,32 @@
 <!DOCTYPE html>
+<!-- Mentor Note: typeof operator - brackets lagane ya na lagane se result kaise badalta hai. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script>
-      document.write(  typeof(45));
-       document.write( " <br> " + typeof("a")); 
-       document.write ( "  <br> " +typeof 3+4);
-       document.write("<br>" +typeof(3+4));
+      document.write(  typeof(45)); // "number" - 45 ek number hai
+       document.write( " <br> " + typeof("a")); // "string" - quotes me hai isliye string
+       document.write ( "  <br> " +typeof 3+4); // dhyaan do: pehle typeof 3 = "number", phir +4 jud kar "number4" banega
+       document.write("<br>" +typeof(3+4)); // brackets me pehle 3+4=7, phir typeof 7 = "number"
        </script>
 </head>
 <body>
     
 </body>
 </html>
+<!--
+Important Concepts:
+- typeof ek operator hai, function nahi; typeof(45) aur typeof 45 dono chalte hain, brackets sirf grouping ke liye hain.
+- Operator precedence: typeof + se pehle apply hota hai, isliye typeof 3+4 pehle "number" banta hai phir 4 string me jud jata hai.
+- typeof hamesha string return karta hai: "number", "string", "boolean", "undefined", "object", "bigint", "function".
+
+Interview Questions:
+Q1. What does typeof 3 + 4 give and why?
+A. It gives "number4" because typeof applies to 3 first, producing the string "number", and then 4 is concatenated to it.
+Q2. Is typeof a function?
+A. No, typeof is an operator; the parentheses are just for grouping the expression.
+Q3. What are the possible return values of typeof?
+A. "undefined", "boolean", "number", "bigint", "string", "symbol", "function" and "object".
+-->

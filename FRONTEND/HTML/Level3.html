@@ -15,6 +15,14 @@ Features - More redable more structurable increases SCO rankings  , increases us
 <!--Types of Semantic tag
 using semantic tags for layout , using the Right Tags , there are three types <header> <main> <footer> -->
 <!DOCTYPE html>
+<!--
+MENTOR NOTES (Hinglish):
+- TYPO FIX: img ka src bina quotes aur 'alt Google' galat tha - src="..." alt="Google" kiya.
+- Semantic tags ki practice: header/main/section/article/aside/footer.
+- Note: comments aur <HR> DOCTYPE se pehle hain - DOCTYPE sabse pehle hona chahiye warna quirks mode aa sakta hai (structure nahi badla, sirf note).
+- target=" _main" standard nahi hai; naye tab ke liye target="_blank" hota hai.
+- div block element (full width), span inline (content jitni width).
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -43,7 +51,7 @@ using semantic tags for layout , using the Right Tags , there are three types <h
       <!--We can make our image clickable and can open links with click simple it the place of link text we need to add url of image with image tag-->
       <p>Click here to open google page</p>
       <a href = "https://google.com" >
-        <img src= https://opensource.google/images/opensource-logomark.svg  alt Google height="40"/></a>
+        <img src="https://opensource.google/images/opensource-logomark.svg" alt="Google" height="40"/></a>
        <!--There are two types of element in html 1. inline(who takes on only required width ) and 2. div(div is a conatiner used for other HTML elements Block Element(takes full width))
        by defult (<div></div>) width is 0 -->
        <!--This is div block 1-->
@@ -89,3 +97,19 @@ using semantic tags for layout , using the Right Tags , there are three types <h
     
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Semantic vs non-semantic tags; semantics help SEO, accessibility, readability.
+- Layout landmarks: header, main, footer, section, article, aside.
+- Block vs inline elements.
+- Clickable image: img inside anchor.
+
+INTERVIEW QUESTIONS:
+Q1. What are semantic tags and why use them?
+A1. Tags whose name describes meaning (header, article); they improve accessibility, SEO and maintainability.
+Q2. Block vs inline elements?
+A2. Block takes full width and starts new line; inline takes only content width.
+Q3. target=_blank security note?
+A3. Add rel='noopener noreferrer' to prevent the new page accessing window.opener.
+-->

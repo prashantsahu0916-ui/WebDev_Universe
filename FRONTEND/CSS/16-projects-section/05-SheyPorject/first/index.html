@@ -1,4 +1,10 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Apple homepage clone: #nav me apple icon, Store/Mac/iPad/iPhone... links, search/bag icons (Remix Icon CDN se).
+- #para me EMI/cashback offer line, #center me iPhone Duo heading + Learn more/Buy buttons.
+- Note: aakhir me ek extra </div> hai, browser ignore kar deta hai - saaf karne ke liye hata sakte ho.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -45,3 +51,17 @@
    </div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Icon font CDN (Remix Icon)
+- Apple-style minimal nav
+
+Interview Questions:
+Q1. How is a navbar usually laid out with flexbox?
+    Ans: The header is display: flex with justify-content: space-between, so logo, links and button sit at opposite ends, and align-items: center aligns them vertically.
+Q2. Why remove text-decoration from nav links?
+    Ans: It removes the default underline so links look like clean menu items; hover styles can then give feedback.
+Q3. What semantic tag is good for navigation links?
+    Ans: The nav element, inside a header, tells browsers and screen readers this block is navigation.
+-->

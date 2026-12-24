@@ -1,3 +1,4 @@
+<!-- Mentor Notes: Async/Sync 01 - Callback Hell page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,19 @@
     <title>Document</title>
 </head>
 <body>
+    <!-- Body khali hai, asal kaam script.js me hai; browser pehle HTML parse karke phir script chalata hai. -->
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - script tag body ke end me hai taaki DOM pehle ban jaye, JS baad me chale.
+  - Console output dekhne ke liye DevTools Console kholo; page par kuch render nahi hota.
+  - Attached script.js callback hell dikhata hai: profile ke baad hi posts milte hain.
+  ================= Interview Questions =================
+  Q1. Why is the script tag placed at the end of body?
+  A1. So the HTML/DOM is parsed first and JavaScript does not block rendering; it also lets JS safely access DOM elements.
+  Q2. Is JavaScript synchronous or asynchronous?
+  A2. JavaScript is single-threaded and synchronous by default, but timers, fetch and events are handled asynchronously via the event loop.
+-->

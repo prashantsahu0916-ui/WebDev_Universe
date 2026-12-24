@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+MENTOR NOTES (Hinglish):
+- TYPO FIX: class 'viw3' thi, CSS me .view3 hai - 'view3' kiya warna teesra section style hi nahi hota.
+- Teen sections: view1 hero, view2 stats, view3 philosophy - har ek me .top/.bottom hisse.
+- small + h2 stats ke liye; button 'OUR STORY' CTA hai.
+- Images ke alt khaali hain - content images par alt hona chahiye.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -50,7 +57,7 @@
           </div>
         </div>
       </section>
-      <section class="viw3">
+      <section class="view3">
         <div class="top">
           <img
             src="https://assets-global.website-files.com/63cffb7c16ab3347fc9734c8/63d42ed21efba1c98e866246_studio-philosophy-p-1080.webp"
@@ -81,3 +88,18 @@
     </main>
   </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Section-based page structure with reusable .top/.bottom pattern.
+- Heading hierarchy h1 hero, h2 stats.
+- Class name must match CSS selector exactly - one letter breaks styling.
+
+INTERVIEW QUESTIONS:
+Q1. Why did viw3 break the design?
+A1. CSS selector .view3 never matched, so that section got no layout styles.
+Q2. When to use <small>?
+A2. For side comments/fine print like labels; here used as stat labels.
+Q3. Alt text best practice?
+A3. Describe image content briefly; empty only if decorative.
+-->

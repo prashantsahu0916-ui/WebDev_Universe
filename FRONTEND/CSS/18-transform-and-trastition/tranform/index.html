@@ -1,12 +1,31 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Transform practice ke do box #box1/#box2.
+- Fix: style.css ka <link> hi missing tha, isliye box dikh hi nahi rahe the - link add kiya.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <div id="box1"></div>
     <div id="box2"></div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Stylesheet link zaroori hai warna CSS apply nahi hoti
+
+Interview Questions:
+Q1. What does transform: translate(50%, 50%) do?
+    Ans: It moves the element by 50% of its own width horizontally and 50% of its own height vertically.
+Q2. Does transform affect layout of other elements?
+    Ans: No, transforms are visual only; the element's original space in layout stays, so siblings do not move.
+Q3. What happens if transform is declared three times in one rule?
+    Ans: Only the last declaration wins; earlier ones are overridden, so combine functions in one transform value.
+-->

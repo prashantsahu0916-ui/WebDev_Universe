@@ -1,3 +1,4 @@
+// Mentor Note: JS Intro - var/let/const, scope, hoisting aur TDZ ke class notes.
 console.log("Hello World !");
 // a= 12; it is a bag in js never use it
 var a; //delcare
@@ -7,8 +8,8 @@ var a = 12; //declare and initialize
 //always function scoped hota hai
 // aap firse declar kar sakte ho and error nahi aayega same name se bhi
 // same as var but it gives error when we declar agian with same name that by we use let
-let a = 12;
-const a = 12; // we have to initilize we any value and we can't change its value further
+let aLet = 12; // Mentor fix: pehle yaha 'let a' tha - var a ke baad same naam se let redeclare karne par SyntaxError aata tha aur poori file ruk jati thi, isliye naam aLet kiya
+const aConst = 12; // Mentor fix: pehle 'const a' tha, wahi redeclare error; naam aConst kiya, concept same hai // we have to initilize we any value and we can't change its value further
 // scop (global , block , functional)
 // without braces(block ) it is global use anyware
 // block inside block use only within block
@@ -51,4 +52,22 @@ const a = 12; // we have to initilize we any value and we can't change its value
    }
    
 
+*/
+
+/*
+Important Concepts:
+- var: function-scoped, redeclare + reassign dono allowed, window object me add hota hai, hoisting me undefined milta hai. Aaj kal avoid karte hain.
+- let: block-scoped, reassign allowed par same scope me redeclare nahi, TDZ me rehta hai jab tak declaration line na aaye.
+- const: block-scoped, declaration ke saath value dena zaroori, reassign nahi hota (par object/array ke andar ki values badal sakti hain).
+- Scope: global (har jagah), function (sirf function ke andar), block (sirf { } ke andar, let/const ke liye).
+- Hoisting: declaration upar uth jati hai, initialization nahi. var ko undefined milta hai; let/const TDZ me hone se ReferenceError dete hain.
+- TDZ (Temporal Dead Zone): block ki shuruaat se declaration line tak ka area jaha variable exist karta hai par use karna error hai.
+
+Interview Questions:
+Q1. What is the difference between var, let and const?
+A. var is function-scoped and can be redeclared, let is block-scoped and can be reassigned but not redeclared, and const is block-scoped and cannot be reassigned after initialization.
+Q2. What is hoisting in JavaScript?
+A. Hoisting means variable and function declarations are moved to the top of their scope before execution, so var gives undefined while let and const throw a ReferenceError due to the temporal dead zone.
+Q3. What is the temporal dead zone?
+A. It is the period from the start of a block until the let or const declaration is executed, during which accessing the variable throws a ReferenceError.
 */

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<!-- NOTE: Day_08 folder mein style.css hai hi nahi, reels wali CSS Day_09/style.css mein rakhi hai, isliye ye link wahan file nahi payega -->
 <link rel="stylesheet" href="style.css">
 <link
   href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
@@ -13,8 +14,10 @@
 <body>
     <main>
         <section>
+            <!-- all-reels = scroll hone wala container. Neeche 3 reel haath se likhi hain sample ke liye, JS chalte hi innerHTML se 10 data wali reel inki jagah le lengi -->
             <div class="all-reels">
                    <div class="reel">
+                   <!-- autoplay+muted: bina click video chalega, loop: khatm hote hi phir shuru -->
                    <video autoplay loop muted src="./reels/firstReel.mp4"></video>
                      <div class="bottom">
                         <div class="user">
@@ -24,6 +27,7 @@
                         </div>
                          <h3>Mine-beutyfull sunsine astheic reel #follow #like #comment</h3>
                      </div>
+                    <!-- right = like/comment/share/menu icons ki khadi line -->
                     <div class="right">
                        <div class="like">
                         <h4 class="like-icon"><i class="ri-heart-line"></i></h4>
@@ -110,3 +114,16 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Har reel ka ek hi structure hai: video/image, bottom mein user+caption, right mein like/comment/share icons.
+  - Ye 3 hard-coded reel sirf sample hain; asal reels script.js ke data se banti hain aur innerHTML inhe replace kar deta hai.
+  - Remix Icon classes (ri-heart-line waghera) icons deti hain, counts h6 mein hain.
+  Interview Questions:
+  Q1. Why does autoplay video need the muted attribute?
+  A. Browsers block autoplay with sound to avoid surprising users; muted autoplay is allowed.
+  Q2. Why generate reels from JavaScript data instead of writing all HTML by hand?
+  A. The same template can render any number of reels from data, so adding a reel means adding one object, not copying markup.
+-->

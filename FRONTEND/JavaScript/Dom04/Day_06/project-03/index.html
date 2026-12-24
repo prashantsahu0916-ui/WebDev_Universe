@@ -8,9 +8,22 @@
 </head>
 <body>
     <main>
+        <!-- cursor = chhota gol div jo mouse ke peeche chalega, h1 ke upar blend hoga -->
         <div class="cursor"></div>
         <h1>NANDINI</h1>
     </main>
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Sirf do element hain: custom cursor div aur bada h1 text, saara magic CSS blend + JS mousemove se hai.
+  - Cursor div khaali hai, uska size/rang poora CSS se aata hai.
+  Interview Questions:
+  Q1. Why make a custom cursor with a div?
+  A. A div can be styled with size, color and blend modes, giving effects the default mouse pointer cannot do.
+  Q2. What role does the h1 play in this effect?
+  A. The large text gives the difference blend something to invert against, making the cursor change color over letters.
+-->

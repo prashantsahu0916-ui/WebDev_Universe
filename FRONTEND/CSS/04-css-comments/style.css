@@ -1,1 +1,15 @@
+/* Mentor note (Hinglish): CSS comment /* ... */ ke beech likhte hain, browser ignore karta hai. HTML comment <!-- --> se alag hai, CSS file me HTML wala nahi chalega. */
 /* This is comment in CSS*/
+
+/* ===== Mentor Notes =====
+Important Concepts:
+- CSS comment syntax: /* comment */ - single ya multi-line dono.
+- Comments code samjhane, section mark karne, ya code temporarily band (comment-out) karne ke kaam aate hain.
+- Comment ke andar */ aate hi comment band ho jata hai, nesting nahi hoti.
+
+Interview Questions:
+Q1. How do you write a comment in CSS?
+A. Between slash-asterisk and asterisk-slash; the browser ignores it completely.
+Q2. Can CSS comments be nested?
+A. No, the first closing marker ends the comment, so nested comments break.
+===== End Mentor Notes ===== */

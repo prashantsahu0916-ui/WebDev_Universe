@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- CSS Anchor Positioning (naya feature): hover wale box ko anchor-name milta hai, .anchor usi ke top/left/right/bottom par chipak jata hai.
+- pointer-events: none taaki overlay hover ko block na kare.
+- mix-blend-mode: difference se overlay ke neeche ke colors ulta dikhte hain - highlight effect.
+- transition se overlay ek box se dusre par smoothly slide hota hai. Browser support abhi limited hai, check karke use karo.
+*/
 /* Universal Reset */
 * {
     margin: 0;
@@ -51,3 +58,19 @@ body{
     mix-blend-mode: difference;
 
 }
+/*
+
+IMPORTANT CONCEPTS:
+- anchor-name / position-anchor / anchor() function: position an element relative to another without JS.
+- Only one element holds --some-anchor at a time (the hovered box), so overlay follows hover.
+- mix-blend-mode difference inverts colors based on backdrop.
+- pointer-events:none for non-interactive overlays.
+
+INTERVIEW QUESTIONS:
+Q1. What problem does CSS anchor positioning solve?
+A1. Positioning tooltips/popovers relative to a trigger element declaratively, without JavaScript measurement.
+Q2. Why pointer-events: none on overlays?
+A2. So mouse events pass through to elements below; otherwise hover/click breaks.
+Q3. What does mix-blend-mode: difference do?
+A3. It subtracts backdrop and element colors, creating an inverted highlight effect.
+*/

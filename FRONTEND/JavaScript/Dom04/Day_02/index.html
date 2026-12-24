@@ -9,12 +9,27 @@
   <body>
     <main>
     <h1>Guess the Last Year IPL Winner</h1>
+    <!-- box1 = rang wala dabba, iske andar #team mein team ka naam aayega -->
     <div id="box1">
         <h1 id="team">***</h1>
     </div>
+    <!-- DHYAN: btn2 = Change, btn1 = Confirm. Number ulta lagta hai, id galat likhi to button dead -->
     <button id="btn2">Change</button>
     <button id="btn1">Confirm</button>
     <script src="script.js"></script>
     </main>
   </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - #team shuru mein *** dikhata hai, Change dabane par JS wahan random team ka naam daalta hai.
+  - Dono button ki id hi JS ke liye pehchan hai; naam (Change/Confirm) aur id ka number match nahi karta, isliye dhyan zaroori hai.
+  - Script main ke andar end mein hai, element banne ke baad hi JS chalega.
+  Interview Questions:
+  Q1. Why do we give ids to buttons in DOM projects?
+  A. So JavaScript can select that exact button with getElementById or querySelector and attach an event listener to it.
+  Q2. Can two elements share the same id?
+  A. No, id must be unique in a page; duplicate ids make selection unpredictable because only the first match is returned.
+-->

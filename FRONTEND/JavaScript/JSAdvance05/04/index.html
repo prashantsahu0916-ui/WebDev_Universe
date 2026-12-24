@@ -1,3 +1,4 @@
+<!-- Mentor Notes: JS Advance 04 - Callback practice page -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,8 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+    <!-- Note: script tag body se pehle (head ke baad) hai; is file me DOM use nahi hota isliye chal jata hai, lekin best practice body ke end me rakhna hai. -->
 <script src="script.js"></script>
 <body>
     
 </body>
 </html>
+
+<!--
+  ================= Important Concepts =================
+  - Script head/body se pehle load hone par DOM elements nahi milenge agar JS unhe access kare.
+  - Is practice me sirf console logs hain, isliye position se farak nahi padta.
+  ================= Interview Questions =================
+  Q1. Why can a script in head fail to find DOM elements?
+  A1. Because it runs before the body is parsed; use defer or place the script at the end of body.
+  Q2. What does the defer attribute do?
+  A2. It downloads the script in parallel and executes it after HTML parsing, in order.
+-->

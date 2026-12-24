@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- #container center me fixed-width card jaisa hai; .name/.name1 bade heading, .image gol photo.
+- .about/.education/.skills sections me text-align aur margin se spacing; .n skill chips jaisi chhoti boxes.
+- Note: .project/.p/.contact/.c classes CSS me hain par HTML me abhi nahi - aage ke sections ke liye ready hain.
+*/
 * {
   margin: 0;
   padding: 0;
@@ -99,3 +105,18 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 20px;
 }
+
+/*
+Important Concepts:
+- Centered container
+- Section title styling
+- Unused CSS pehchanna
+
+Interview Questions:
+Q1. Why use a card layout with flex column?
+    Ans: Flex column stacks image, text and link vertically while gap and padding keep consistent spacing inside the card.
+Q2. What does box-sizing: border-box do?
+    Ans: It includes padding and border inside the declared width/height, so sizing stays predictable.
+Q3. How does border-radius help a card design?
+    Ans: It rounds corners, and with overflow control it can also clip inner content to the rounded shape.
+*/

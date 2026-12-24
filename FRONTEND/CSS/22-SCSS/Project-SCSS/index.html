@@ -1,4 +1,10 @@
 <!doctype html>
+<!--
+MENTOR NOTES (Hinglish):
+- h1 'Marvel' overlay text hai, main ke andar 5 khaali section image panels hain.
+- Sections khaali hain kyunki images CSS background-image se aati hain.
+- Browser style.css padhta hai, style.scss nahi - SCSS compile hota hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,3 +23,18 @@
     </main>
   </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- Structure for expanding flex gallery: main > section x5.
+- Background-image panels vs <img>: background suits decorative cover images.
+- Overlay heading positioned over gallery via CSS.
+
+INTERVIEW QUESTIONS:
+Q1. Background-image vs img tag - when which?
+A1. img for content images needing alt/SEO; background for decorative images needing cover/position control.
+Q2. Why does browser not load .scss directly?
+A2. Browsers only understand CSS; SCSS must be compiled to CSS first.
+Q3. Semantic issue with empty sections?
+A3. Empty sections have no meaning for assistive tech; aria-labels or real content would help.
+-->

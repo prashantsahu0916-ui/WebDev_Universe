@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- grid-template-areas se 3x3 naksha banaya hai: left-top do row tak faila hai, bottom-right bhi do row.
+- Columns 100px 1fr 300px, rows 200px 1fr 2fr, gap 10px.
+- Har element ko grid-area naam se uski jagah mili hai. Dhyan do: left-bottom area nakse me hai par koi element use nahi karta, wo jagah khali rahegi.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -42,3 +48,19 @@ footer {
   grid-area: bottom-right;
   background: lightgrey;
 }
+
+/*
+Important Concepts:
+- grid-template-areas visual map
+- fr unit
+- grid-area placement
+- gap
+
+Interview Questions:
+Q1. What is the difference between flexbox and grid?
+    Ans: Flexbox is mainly one-dimensional (row or column); grid controls rows and columns together in two dimensions.
+Q2. What does grid-template-areas do?
+    Ans: It names regions of the grid in a visual map, and each item is placed with grid-area using that name.
+Q3. What does 1fr mean in grid?
+    Ans: It is one fraction of the free space left after fixed tracks and gaps are taken out.
+*/

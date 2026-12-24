@@ -1,3 +1,10 @@
+/*
+MENTOR NOTES (Hinglish):
+- @mixin flex-column($gap) - baar-baar use hone wala flex column pattern ek jagah, gap parameter ke saath.
+- @include flex-column(2rem) jahan chahiye wahan mixin ki CSS copy ho jati hai compile time par.
+- clamp() se fluid font-size; media query 900px par row / row-reverse layout.
+- view3 me row-reverse se image/text ki side ulta ho jati hai desktop par.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -168,3 +175,19 @@ main {
     }
   }
 }
+/*
+
+IMPORTANT CONCEPTS:
+- Mixins with parameters and default values ($gap: 0rem).
+- Nesting + media query containing nested rules.
+- Mobile-first: column base, row at >=900px.
+- row-reverse alternates visual order without changing HTML.
+
+INTERVIEW QUESTIONS:
+Q1. Mixin vs extend in SCSS?
+A1. Mixin copies declarations (can take arguments); @extend shares a selector. Mixins suit parameterized patterns.
+Q2. What is a default parameter in a mixin?
+A2. Value used when @include passes no argument, e.g. $gap: 0rem.
+Q3. Why row-reverse instead of reordering HTML?
+A3. Keeps DOM/accessibility order logical while changing visual layout.
+*/

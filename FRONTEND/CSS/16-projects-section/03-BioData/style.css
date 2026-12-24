@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- body flex se .main (60% width) center me hai; .first 35% halka, .second 65% laal gradient.
+- .img gol photo frame hai: border-radius:50%, overflow:hidden, absolute + z-index:2 se dono column ke upar overlap karti hai.
+- .photo object-fit:cover se frame bharti hai bina stretch hue.
+*/
 * {
   margin: 0;
   padding: 0;
@@ -55,3 +61,19 @@ body {
   object-fit: cover;
   object-position: center top;
 }
+
+/*
+Important Concepts:
+- Percentage two-column layout
+- Circular image: border-radius 50% + overflow hidden
+- object-fit: cover
+- z-index overlap
+
+Interview Questions:
+Q1. When does z-index work?
+    Ans: z-index mainly works on positioned elements (relative, absolute, fixed, sticky) and flex/grid items; on a static element it usually has no effect.
+Q2. What is a stacking context?
+    Ans: It is a group of elements painted together; z-index values compete inside the same stacking context, not globally across the page.
+Q3. Two overlapping boxes: which one comes on top by default?
+    Ans: Without z-index, the element later in the DOM generally paints on top; a higher z-index on a positioned element brings it forward.
+*/

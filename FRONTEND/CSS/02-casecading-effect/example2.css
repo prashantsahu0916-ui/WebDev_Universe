@@ -1,4 +1,17 @@
+/* Mentor note (Hinglish): External file: h1 black background. Lekin HTML me internal (purple) iske BAAD likha hai aur inline (yellow) sabse upar, isliye ye black dikhega nahi - yahi cascade demo hai. */
 h1 {
   background-color: black;
   color: white;
 }
+
+/* ===== Mentor Notes =====
+Important Concepts:
+- Same specificity par jo rule baad me aata hai wo jeet-ta hai (source order).
+- External file link ki position hi uski order decide karti hai.
+
+Interview Questions:
+Q1. Between internal and external CSS, which wins?
+A. Neither is inherently stronger; with equal specificity, whichever appears later in the document wins.
+Q2. Why is external CSS still recommended?
+A. It is reusable across pages, cacheable by the browser, and keeps structure and styling separate.
+===== End Mentor Notes ===== */

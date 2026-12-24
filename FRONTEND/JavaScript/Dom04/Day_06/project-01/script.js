@@ -1,3 +1,4 @@
+// users = 5 logo ka data, har ek object hai. Abhi sirf data hai, page par card banana (render) pending hai
 const users = [
   {
     id: 1,
@@ -6,7 +7,7 @@ const users = [
     profession: "Frontend Developer",
     description:
       "Passionate frontend developer who loves building modern, responsive, and user-friendly web applications.",
-    tags: ["HTML", "CSS", "JavaScript", "React"],
+    tags: ["HTML", "CSS", "JavaScript", "React"], // tags bhi ek chhota array hai, object ke andar array
   },
   {
     id: 2,
@@ -45,3 +46,15 @@ const users = [
     tags: ["JavaScript", "Node.js", "MongoDB", "React"],
   },
 ];
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Array of objects data model hai: id, fullName, image, profession, description, tags har user ke liye.
+   - Nested array: tags object ke andar array hai, render karte waqt is par alag loop lagega.
+   - Abhi koi DOM code nahi hai; agla step forEach/map se har user ka card bana kar main mein daalna hai.
+   Interview Questions:
+   Q1. How would you render these users as cards?
+   A. Loop over the array with forEach or map, build a card HTML string with template literals for each user, and set it into the container with innerHTML.
+   Q2. Why give each object an id?
+   A. To uniquely identify each user, which helps when updating, deleting or using keys in frameworks like React.
+*/

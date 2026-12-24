@@ -1,3 +1,4 @@
+/* Mentor note (Hinglish): Reset (* margin/padding 0, border-box), #box 500x500 red, margin 50px bahar, padding 70px andar. Button par dotted border, radius. Comment me gradients ke experiments band pade hain. */
 * {
   margin: 0;
   padding: 0;
@@ -60,3 +61,18 @@ button {
   border: 5px dotted red;
   /* border: none; default border chal jati hai  */
 }
+
+/* ===== Mentor Notes =====
+Important Concepts:
+- * reset default margin/padding hatata hai taaki har browser me ek jaisa dikhe.
+- box-sizing:border-box me padding/border width ke andar gin-te hain, box 500px hi rahega.
+- margin/padding shorthand: 1 value chaaro taraf, 2 value top-bottom/left-right, 4 value top-right-bottom-left (clockwise).
+- Note: size:100px aur font-weight:100px invalid properties/values hain, browser ignore karega - font-weight 100-900 number ya bold/normal hota hai, bina px.
+- border:5px dotted red = width, style, color; border-radius kone gol karta hai.
+
+Interview Questions:
+Q1. What is box-sizing: border-box?
+A. Padding and border are included inside the declared width and height, so the box does not grow beyond its set size.
+Q2. How does margin shorthand work with 2 and 4 values?
+A. Two values mean top-bottom then left-right; four values go clockwise: top, right, bottom, left.
+===== End Mentor Notes ===== */

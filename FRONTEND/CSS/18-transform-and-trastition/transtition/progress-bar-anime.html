@@ -1,4 +1,9 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Progress bar card: upar .status me 0% aur 100%, neeche .prograss-card bar.
+- Hover par ::before ki width transition se 0 se full bharti hai - progress animation jaisa effect. Class naam me 'prograss' spelling hai par HTML/CSS dono me same hai isliye kaam karta hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -61,3 +66,17 @@
     <div class="prograss-card"></div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Progress bar with ::before width transition
+- overflow hidden se bar clip
+
+Interview Questions:
+Q1. How does a hover fill effect with ::before work?
+    Ans: The ::before layer sits behind/inside the button with width 0, and on hover its width transitions to 100%, creating a fill sweep.
+Q2. Why does the button need position: relative for ::before fill?
+    Ans: So the absolutely positioned ::before is placed relative to the button, not the page.
+Q3. Why use overflow: hidden on such a button?
+    Ans: It clips the growing ::before layer to the button's rounded corners so it does not spill out.
+-->

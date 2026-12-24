@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor Note: Intro page; external script.js yahi se load hoti hai (attached file). -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,6 +7,18 @@
     <title>Document</title>
   </head>
   <body>
-    <script src="script1.js"></script>
+    <!-- Mentor fix: src pehle "script1.js" tha jo file exist nahi karti, isliye JS load hi nahi hoti thi; sahi attached file script.js hai. -->
+    <script src="script.js"></script>
   </body>
 </html>
+<!--
+Important Concepts:
+- External script: src me sahi file name/path hona zaroori hai, galat naam par browser 404 deta hai aur JS nahi chalti.
+- Console output dekhne ke liye browser me F12 (DevTools) ka Console tab kholo; script.js ka console.log wahi dikhega.
+
+Interview Questions:
+Q1. How do you run an external JavaScript file from HTML?
+A. Using a script tag with the src attribute pointing to the file, for example <script src="script.js"></script>.
+Q2. Where do you see console.log output?
+A. In the browser DevTools Console tab, opened with F12.
+-->

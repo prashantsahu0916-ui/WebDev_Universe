@@ -1,3 +1,9 @@
+/*
+Mentor Notes (Hinglish):
+- #nav flex + center alignment, chhota font Apple jaisa look deta hai.
+- #center background image (background-size/position) ke upar badi heading aur do pill buttons #b1/#b2.
+- Fix: font-weight:100px galat tha, 100 kiya - 2 jagah.
+*/
 @font-face {
   font-family: apple;
   src: url(./sf-pro-text_semibold.woff2);
@@ -22,7 +28,7 @@ body {
   gap: 40px;
   padding: 15px;
   background-color: #f5f5f8;
-  font-weight: 100px;
+  font-weight: 100;
   font-family: apple;
 }
 #para {
@@ -34,7 +40,7 @@ body {
   justify-content: center;
   font-size: 15px;
   color: #222224;
-  font-weight: 100px;
+  font-weight: 100;
 }
 #center {
   text-align: center;
@@ -75,3 +81,18 @@ body {
   color: royalblue;
   border-color: royalblue;
 }
+
+/*
+Important Concepts:
+- Background image hero
+- Pill buttons border-radius se
+- Icon font sizing
+
+Interview Questions:
+Q1. What is a hero section?
+    Ans: It is the first prominent section of a page with a headline, short text and call-to-action buttons, designed to grab attention.
+Q2. Why use max-width with margin auto in a hero wrapper?
+    Ans: It limits line length on wide screens and centers the content, keeping the layout readable.
+Q3. How do two CTA buttons differ visually?
+    Ans: Usually the primary button has a filled background and the secondary is outlined or plain, guiding the user to the main action.
+*/

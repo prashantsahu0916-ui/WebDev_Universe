@@ -1,3 +1,9 @@
+/*
+MENTOR NOTES (Hinglish):
+- @mixin flexCenter() - bina parameter wala mixin, main aur section dono me @include hua.
+- BUG NOTE (logic nahi badla): button-style($bg-color) parameter leta hai par andar background-color: $bg-color likha hi nahi, isliye blue/red apply nahi hota. Fix ek line hai, khud try karo.
+- Nesting: main > section > h1 bilkul HTML jaisa structure.
+*/
 /* Universal Reset */
 * {
   margin: 0;
@@ -48,3 +54,18 @@ main {
 .red2 {
   @include button-style(red);
 }
+/*
+
+IMPORTANT CONCEPTS:
+- Mixins: define once with @mixin, reuse with @include.
+- Mixin parameters must be used inside body to have effect.
+- Nesting mirrors DOM hierarchy.
+
+INTERVIEW QUESTIONS:
+Q1. What are SCSS mixins?
+A1. Reusable blocks of declarations, optionally parameterized, included wherever needed.
+Q2. Why do both buttons look same?
+A2. The $bg-color argument is never applied as background-color inside the mixin.
+Q3. Mixin vs CSS variable?
+A3. Variables hold values at runtime in browser; mixins generate CSS at compile time.
+*/

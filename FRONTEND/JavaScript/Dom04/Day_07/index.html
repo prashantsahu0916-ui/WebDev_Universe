@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<!-- NOTE: link head ke bahar hai, sahi jagah head ke andar hai, browser phir bhi laga leta hai -->
 <link rel="stylesheet" href="style.css">
 <body>
     <main>
         <h1>PIANO</h1>
+        <!-- box mein piano ki keys (button) hain, har key par keyboard ka letter likha hai -->
         <div class="box">
             <button id="one">
                 P
@@ -72,4 +74,17 @@
   <script src="script.js"></script>
 </body>
 </html>
-//pading
+<!-- pending: key dabane par sound bajana baki hai -->
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - 18 button piano keys hain, har par ek letter (P A S D F...) jo keyboard key se match karega.
+  - Har button ki alag id hai (one, second, third...), kuch id ki spelling ajeeb hai (twle, thardi) lekin JS mein wahi likhni padegi.
+  - Sound wala hissa abhi pending hai, sirf structure taiyaar hai.
+  Interview Questions:
+  Q1. Why put the letter on each piano key button?
+  A. So the user knows which keyboard key triggers that piano note, matching the keydown handling in JavaScript.
+  Q2. Is giving every key a separate id the best approach?
+  A. It works for few keys, but a shared class with a data attribute for the note is cleaner and scales better.
+-->

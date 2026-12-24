@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Mentor Note: document object + data types - document.write se page par HTML/CSS ke saath print. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,21 +8,36 @@
 </head>
 <body>
     <script>
-        document.write("<b>hello</b>");
-        document.write("<br>HelloWorld print in main page");
-        document.write("<h1>supports HTML/CSS</h1>");
-        document.write("<p style='color:blue;'>supports Css also</p>");
-        let n = 25;
+        document.write("<b>hello</b>"); // HTML tag bhi kaam karta hai, bold print hoga
+        document.write("<br>HelloWorld print in main page"); // <br> se nayi line
+        document.write("<h1>supports HTML/CSS</h1>"); // heading tag render hota hai
+        document.write("<p style='color:blue;'>supports Css also</p>"); // inline CSS bhi chalti hai
+        let n = 25; // number type
         document.write(n);
-        document.write("<br>" + typeof(n));
-        let b = 2845793257903579385790357298579823759837589359n;
+        document.write("<br>" + typeof(n)); // typeof batata hai: "number"
+        let b = 2845793257903579385790357298579823759837589359n; // end me n = BigInt, bahut bade number ke liye
         document.write("<br>" + b);
-        document.write("<br>"+ typeof(b));
-        document.write("<br>" + "we can use single code as string use of doobule code 'prashant' ese ");
-        document.write("<br>"+ ' viceversa"prashant" sahu ');
-        document.write("<br>"+ 'SCALive\'s "js" class'); // dono use kar sakte hai 
+        document.write("<br>"+ typeof(b)); // typeof: "bigint"
+        document.write("<br>" + "we can use single code as string use of doobule code 'prashant' ese "); // double quotes ke andar single quote free hai
+        document.write("<br>"+ ' viceversa"prashant" sahu '); // single quotes ke andar double quote free hai
+        document.write("<br>"+ 'SCALive\'s "js" class'); // dono use kar sakte hai - \' se quote escape hota hai
         
         
     </script>
 </body>
 </html>
+<!--
+Important Concepts:
+- document: poore web page ko represent karne wala object; document.write() page par content likhta hai (seekhne ke liye theek, real apps me DOM methods use hote hain kyunki write page load ke baad purana content mita sakta hai).
+- typeof operator variable ka type batata hai: number, string, boolean, bigint, undefined, object.
+- BigInt: number ke end me n lagane se bahut bade integers exact store hote hain, jo normal number me precision kho dete hain.
+- Quotes: string single ya double dono se banti hai; andar wahi quote chahiye to backslash se escape karo, jaise \'.
+
+Interview Questions:
+Q1. What is the document object in JavaScript?
+A. It represents the web page loaded in the browser and gives methods to read and modify its content, like document.write().
+Q2. What does typeof return for a BigInt value?
+A. It returns "bigint".
+Q3. Why is document.write() avoided in production code?
+A. If called after the page has loaded, it can overwrite the whole document, so developers use DOM methods like textContent or appendChild instead.
+-->

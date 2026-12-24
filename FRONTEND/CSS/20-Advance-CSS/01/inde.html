@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+MENTOR NOTES (Hinglish):
+- File name 'inde.html' hai (index nahi) - browser default page nahi manega, note kar lo.
+- Sirf ek .box div ke andar h1 hai; saara magic style.css ki animation me hai.
+- viewport meta mobile par sahi scale ke liye hai.
+-->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -12,3 +18,18 @@
     </div>
 </body>
 </html>
+<!--
+
+IMPORTANT CONCEPTS:
+- External CSS link: <link rel=stylesheet> se style.css attach hoti hai, HTML sirf structure deta hai.
+- Class selector hook: .box class CSS ko is div ko target karne deti hai.
+- Semantic scope: ek hi heading hai isliye h1 theek hai.
+
+INTERVIEW QUESTIONS:
+Q1. Why do we link CSS in the head?
+A1. So styles load before the body renders, avoiding unstyled flash (FOUC).
+Q2. What does the viewport meta tag do?
+A2. It sets layout width to device width and initial zoom to 1, essential for responsive design.
+Q3. Class vs id for styling?
+A3. Classes are reusable on many elements; ids must be unique per page, so classes are preferred for styling.
+-->

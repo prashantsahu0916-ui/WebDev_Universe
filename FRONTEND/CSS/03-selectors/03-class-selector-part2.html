@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): Ek element ko multiple classes: class='text text1' - .text se blue background, .text1 se pink color, dono ek saath. Common class reuse + specific class se override/combine. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -32,3 +33,16 @@
     <h2 class="text2">this is number four</h2>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- Ek element par space dekar kai classes lag sakti hain; sabke rules combine hote hain.
+- Agar do classes same property dein to CSS file me jo baad me likhi hai wo jeetegi (class attribute ka order matter nahi karta).
+- Common class = shared style, extra class = variation - yahi reusable design ka base hai.
+
+Interview Questions:
+Q1. Can one element have multiple classes?
+A. Yes, separated by spaces, and styles from all of them apply and combine.
+Q2. If two classes set the same property, which wins?
+A. The rule that appears later in the stylesheet wins, regardless of the order in the class attribute.
+===== End Mentor Notes ===== -->

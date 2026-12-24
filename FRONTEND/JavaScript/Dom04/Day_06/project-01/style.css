@@ -12,7 +12,7 @@ html, body {
 }
 main{
   background-color: black;
-  height: 1000%;
+  height: 1000%; /* NOTE: 1000% bahut zyada hai, shayad 100% likhna tha, isse page bahut lamba ho jayega */
   width: 100%;
 }
 .card {
@@ -27,6 +27,7 @@ main{
 .card img{
     height: 150px;
     width: 150px;
+    /* border-radius 50%: chaukor photo gol (circle) ban jati hai */
     border-radius: 50%;
     margin-bottom: 20px;
    
@@ -36,7 +37,20 @@ main{
     font-size: 34px;
     white-space: nowrap;
 }
+/* h4 ki style taiyaar hai lekin HTML mein abhi h4 nahi hai, profession ke liye hoga */
 .card h4{
     font-size: 34px;
     white-space: nowrap;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Card fixed size (300x350) hai, text center mein, photo gol crop hoti hai.
+   - white-space nowrap naam ko ek hi line mein rakhta hai, lamba naam overflow kar sakta hai.
+   - main ki height 1000% galti lagti hai; normal layout ke liye 100% ya min-height 100vh hota hai.
+   Interview Questions:
+   Q1. How do you make a circular profile image in CSS?
+   A. Give the image equal width and height and border-radius 50 percent, usually with object-fit cover so it does not stretch.
+   Q2. What does white-space: nowrap do?
+   A. It prevents text from wrapping to the next line, which can cause overflow if the text is longer than the container.
+*/

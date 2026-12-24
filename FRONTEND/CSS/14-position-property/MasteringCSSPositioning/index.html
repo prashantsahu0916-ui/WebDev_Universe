@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Position practice page: car1/car2/car3 absolute ka effect dikhate hain, #box>#small relative parent ke andar absolute child.
+- #box2 lambi height (3000px) scroll ke liye hai, #small2 fixed element hai.
+- #parent>#child me lamba text + #sticky hai taaki sticky scroll behaviour dikhe. Neeche tumhare apne Hinglish notes bhi pehle se hain.
+- Fix: '< div id=parent>' me extra space tha, wo text ban raha tha - '<div' kiya.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -17,7 +24,7 @@
     <div id="box2">
       <div id="small2"></div>
     </div>
-    < div id="parent">
+    <div id="parent">
       <div id="child">
         <h1>
           Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae
@@ -65,3 +72,18 @@ jo upar utt jata hai usko move kar sakte hai using these -->
  sticky(fixed) ho jayega jab tak uss ka parent pura scorll na ho jaye jese hi uska parent prra scorll ho jayega bo sticky elemnt 
  bhi scroll ho jayega  but in position fixed bo esa nahi hota we hamesa ke liye fixed rehta hai 
  -->
+
+<!--
+Important Concepts:
+- Absolute element flow se bahar ho jata hai
+- Relative parent = absolute child ka reference
+- Fixed vs sticky on scroll
+
+Interview Questions:
+Q1. What is the difference between absolute and relative positioning?
+    Ans: Relative keeps the element in normal flow and offsets it from its own place; absolute removes it from flow and positions it against the nearest positioned ancestor.
+Q2. Against what is an absolutely positioned element placed if no ancestor is positioned?
+    Ans: It is placed against the initial containing block, effectively the page/viewport area.
+Q3. What does position: sticky do?
+    Ans: It behaves like relative until a scroll threshold such as top: 0 is reached, then it sticks within its parent until the parent scrolls past.
+-->

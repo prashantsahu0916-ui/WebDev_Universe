@@ -1,10 +1,17 @@
+/*
+Mentor Notes (Hinglish):
+- @font-face se local Helvetica font register hua, Google font Outfit @import se aaya (import sabse upar hona chahiye - fix kiya).
+- #nav aur #bottombar flex + space-between se teen hisso me bante hain.
+- #botleft, #bottombar aur teeno images position:absolute se page par jagah-jagah rakhe gaye hain; #main par relative nahi hai, isliye ye page ke hisab se place hote hain.
+- #main > h1 250px ka bada Sweaters heading hai, gradient background #main par hai.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
 @font-face {
   font-family: "Helvetica";
   src: url("./HelveticaNowDisplay-ExtBdlta.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap");
 
 * {
   font-family: "Outfit", sans-serif;
@@ -111,3 +118,19 @@ body {
   letter-spacing: 5px;
   text-transform: uppercase;
 }
+
+/*
+Important Concepts:
+- @font-face vs @import font loading
+- position:absolute + top/left/bottom percentages
+- Child selector (#main > h1) vs descendant selector (#nav a)
+- linear-gradient background
+
+Interview Questions:
+Q1. What is the difference between absolute and relative positioning?
+    Ans: Relative keeps the element in normal flow and offsets it from its own place; absolute removes it from flow and positions it against the nearest positioned ancestor.
+Q2. Against what is an absolutely positioned element placed if no ancestor is positioned?
+    Ans: It is placed against the initial containing block, effectively the page/viewport area.
+Q3. What does position: sticky do?
+    Ans: It behaves like relative until a scroll threshold such as top: 0 is reached, then it sticks within its parent until the parent scrolls past.
+*/

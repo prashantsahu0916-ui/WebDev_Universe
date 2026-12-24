@@ -23,10 +23,12 @@ main{
     background: linear-gradient(to top,white , rgb(236, 188, 188));
     display: flex;
     flex-direction: column;
+    /* justify-content end: keys main ke neeche ki taraf chipki rahengi, upar PIANO title ki jagah */
     justify-content: end;
     padding: 0px 50px;
     border-radius: 10px;
 }
+/* Har key kaali, lambi (170px) aur patli (5% width), piano ki kaali keys jaisi */
 button{
     background-color: black;
     height: 170px;
@@ -41,8 +43,21 @@ button{
 button:active{
     scale: 0.95;
 }
+/* PIANO title absolute hai, piano box ke upar center mein */
 h1{
     position: absolute;
     top: 32%;
     left: 45%;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Main ek gradient wala dabba hai, flex column + justify end keys ko neeche rakhta hai.
+   - Keys button hain; .box par flex nahi hai isliye button inline ki tarah ek line mein aate hain.
+   - button:active scale dabane par key chhoti hoti hai, press feel aata hai.
+   Interview Questions:
+   Q1. Why use buttons for piano keys instead of divs?
+   A. Buttons are focusable and clickable by default and work with keyboard, which suits an instrument interface.
+   Q2. What does justify-content: flex-end do in a column layout?
+   A. It pushes the items to the bottom of the container along the vertical main axis.
+*/

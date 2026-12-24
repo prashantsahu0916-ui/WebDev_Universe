@@ -9,6 +9,7 @@
 </head>
 <body>
      <main>
+                <!-- Ek sample card haath se likha hai, asal mein script.js ke users data se aise card banna baki hai (pending) -->
         <div class="card">
             <img src="https://images.unsplash.com/photo-1732963947955-858ad7d5e540?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
              alt="">
@@ -17,7 +18,21 @@
              
         </div>
      </main>
-    <script>script.js</script>
+    <!-- FIX: pehle script tag mein src missing tha, sirf text script.js likha tha, isliye JS load hi nahi hota tha -->
+    <script src="script.js"></script>
 </body>
 </html>
-//pending
+<!-- pending: users data se cards render karna baki hai -->
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Ye ek sample/static card hai: photo, naam (h3) aur description (p).
+  - Asal plan data-driven hai: script.js ke users array se har user ka card JS se banna hai.
+  - Script tag mein src attribute hona zaroori hai, bina src ke file load nahi hoti.
+  Interview Questions:
+  Q1. What happens if a script tag has no src and only text inside?
+  A. The browser treats the text as inline JavaScript code, so a filename written as text does nothing and the external file never loads.
+  Q2. Static HTML card vs cards generated from data?
+  A. Static cards are hand-written and fixed; generating from an array lets you show any number of users by changing only the data.
+-->

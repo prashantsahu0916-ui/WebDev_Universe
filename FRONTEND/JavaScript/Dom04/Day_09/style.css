@@ -20,6 +20,7 @@ main {
     height: 100%;
     padding: 10px;
 }
+/* section = phone jaisa 400px chauda dabba, reels iske andar scroll hoti hain. NOTE: ye reels (Day_08) wali CSS hai lekin file Day_09 folder mein hai */
 section {
     height: 100%;
     width: 400px;
@@ -46,6 +47,7 @@ section {
 .all-reels::-webkit-scrollbar {
     display: none;
 }
+/* Har reel poori height leti hai aur relative hai, taaki bottom/right overlay iske andar chipkein */
 .reel {
     height: 100%;
     width: 100%;
@@ -69,6 +71,7 @@ video {
     height: 100%;
     width: 100%;
 }
+/* bottom overlay: user, follow button aur caption video ke upar neeche ki taraf */
 .reel .bottom {
     height: 20%;
     width: 100%;
@@ -106,6 +109,7 @@ video {
     font-size: 16px;
     font-weight: 500;
 }
+/* right overlay: like/comment/share icons ki khadi line, reel ke daahine kinare par */
 .right {
     display: flex;
     flex-direction: column;
@@ -135,3 +139,16 @@ video {
     justify-content: center;
     align-items: center;
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Scroll snap: .all-reels par scroll-snap-type y mandatory aur har .reel par snap-align start, isliye scroll ek reel par rukta hai, aadhi reel par nahi.
+   - Scrollbar chhupi hai (::-webkit-scrollbar display none) lekin scroll kaam karta hai.
+   - Overlay positioning: reel relative, bottom aur right absolute, isliye text/icons video ke upar rehte hain.
+   - video object-fit cover poora dabba bharta hai bina khiche.
+   Interview Questions:
+   Q1. What is CSS scroll snap?
+   A. It makes a scroll container snap to defined points, here each reel, so scrolling stops exactly on one full reel like Instagram.
+   Q2. How do you hide a scrollbar but keep scrolling?
+   A. Style the scrollbar pseudo-element with display none for WebKit browsers, and scrollbar-width none for Firefox; scrolling itself still works.
+*/

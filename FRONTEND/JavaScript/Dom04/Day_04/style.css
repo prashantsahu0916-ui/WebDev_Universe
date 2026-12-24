@@ -24,6 +24,7 @@ body {
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
     display: flex;
+    /* space-evenly: card ke andar text, bar, bottom barabar gap se */
     justify-content: space-evenly;
     align-items: center;
     flex-direction: column;
@@ -37,6 +38,7 @@ body {
     border-radius: 10px;
    
 }
+/* inner ki width 0% se shuru, JS isey badha kar bar bharta hai */
 .inner {
     width: 0%;
     height: 100%;
@@ -57,6 +59,7 @@ span {
     width: 100%;
     height: 35%;
     display: flex;
+    /* space-between: percentage left, button right kinare par */
     justify-content: space-between;
     align-items: center;
 }
@@ -76,3 +79,15 @@ button{
 button:active{
     transform: scale(0.95);
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Card flex column hai, isliye text, progress bar aur bottom row upar se neeche sajte hain.
+   - .inner width 0% starting state hai; CSS transition nahi hai, JS har step par width badalta hai.
+   - button:active scale dabane ka chhota sa feedback deta hai.
+   Interview Questions:
+   Q1. space-between vs space-evenly in Flexbox?
+   A. Space-between puts first and last items at the edges with gaps between; space-evenly gives equal gaps everywhere including the edges.
+   Q2. How does the fill width show progress?
+   A. The inner div width is set as a percentage of the outer track, so 45 percent width looks like 45 percent downloaded.
+*/

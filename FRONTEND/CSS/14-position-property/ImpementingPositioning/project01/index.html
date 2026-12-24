@@ -1,4 +1,10 @@
 <!doctype html>
+<!--
+Mentor Notes (Hinglish):
+- Ye BEGIES sweater landing page ka structure hai: #nav me left links, beech me logo, right links.
+- #botleft me Product Details/material hai, #bottombar me New Collection + Shop The Look.
+- Teen img (#first/#second/#third) ko style.css me absolute position se collage jaisa rakha gaya hai.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -55,3 +61,18 @@
     </div>
   </body>
 </html>
+
+<!--
+Important Concepts:
+- Semantic structure: nav links, heading hierarchy h1/h3/h4
+- IDs as CSS hooks for absolute positioning
+- Unsplash images with empty alt (decorative); real project me meaningful alt dena chahiye
+
+Interview Questions:
+Q1. What is the difference between absolute and relative positioning?
+    Ans: Relative keeps the element in normal flow and offsets it from its own place; absolute removes it from flow and positions it against the nearest positioned ancestor.
+Q2. Against what is an absolutely positioned element placed if no ancestor is positioned?
+    Ans: It is placed against the initial containing block, effectively the page/viewport area.
+Q3. What does position: sticky do?
+    Ans: It behaves like relative until a scroll threshold such as top: 0 is reached, then it sticks within its parent until the parent scrolls past.
+-->

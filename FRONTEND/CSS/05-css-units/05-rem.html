@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Mentor note (Hinglish): rem root (html) se: html 40px, child 3rem = 120px, parent ke 20px se koi farak nahi. Isliye rem em se zyada predictable hai. -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -27,3 +28,16 @@
     </div>
   </body>
 </html>
+
+<!-- ===== Mentor Notes =====
+Important Concepts:
+- 1rem = html (root) ka font-size, default 16px.
+- rem parent se affect nahi hota, poori site me consistent rehta hai.
+- Responsive typography/spacing ke liye rem best practice hai; user browser font badle to layout scale hota hai.
+
+Interview Questions:
+Q1. What is rem and how is it different from em?
+A. Rem is relative to the root html font size only, while em is relative to the parent, so rem does not compound.
+Q2. Why is rem preferred for spacing and fonts?
+A. It is predictable and consistent across the whole page and respects user font-size settings.
+===== End Mentor Notes ===== -->

@@ -11,11 +11,13 @@
         <div class="img">
             <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
             <h1>Angle Priya</h1>
+            <!-- h2 = status, shuru mein Stranger, JS isey Friends/Stranger badlega -->
             <h2>
                 Stranger
             </h2>
         </div>
         <div class="bottom">
+            <!-- id remove / add se JS dono button pakadta hai -->
             <button id="remove">Remove</button>
             <button id="add">Add Friend</button>
         </div>
@@ -23,3 +25,15 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<!--
+  ===== MENTOR NOTES =====
+  Important Concepts:
+  - Card ke teen hisse: photo+naam+status upar, do button neeche.
+  - Status h2 hi wo element hai jo JS badalta hai, isliye usey alag rakha gaya hai.
+  Interview Questions:
+  Q1. Why separate structure (HTML), style (CSS) and behavior (JS)?
+  A. So each file has one job; changing the look does not break logic, and changing logic does not break markup.
+  Q2. How does JS know which button was clicked?
+  A. Each button has a unique id and its own event listener, so the handler itself tells which action to run.
+-->

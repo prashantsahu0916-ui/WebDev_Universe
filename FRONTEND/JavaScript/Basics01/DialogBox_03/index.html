@@ -1,15 +1,30 @@
 <!DOCTYPE html>
+<!-- Mentor Note: alert() wala dialog box - sirf message dikhata hai, OK dabane par band. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>alert</title>
     <script>
-        let a = 45;
-        alert("value of alret is "+ a);   
+        let a = 45; // variable me value store ki
+        alert("value of alret is "+ a); // + se string aur number jud gaye (concatenation), popup me dikha
     </script>
 </head>
 <body>
     
 </body>
 </html>
+<!--
+Important Concepts:
+- alert(message): browser ka modal popup; jab tak OK nahi dabate, page ka baaki code ruk jata hai (blocking).
+- String concatenation: "text" + a me number string ban kar jud jata hai.
+- alert kuch return nahi karta (undefined), ye sirf information dene ke liye hai.
+
+Interview Questions:
+Q1. What does alert() do in JavaScript?
+A. It shows a modal popup with a message and an OK button, and pauses script execution until the user clicks OK.
+Q2. What does alert() return?
+A. It returns undefined because it only displays information and takes no input.
+Q3. Is alert() good for real production UI?
+A. No, it blocks the page and cannot be styled, so real apps use custom modals or toast notifications instead.
+-->

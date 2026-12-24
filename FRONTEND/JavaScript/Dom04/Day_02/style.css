@@ -16,6 +16,7 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
+    /* column: heading, box, button upar se neeche ek line mein */
     flex-direction: column;
     gap: 40px;
     background-color: black;
@@ -37,6 +38,7 @@ button{
     background: linear-gradient(to right, #d56b84, #9a5549);
    margin-top: 20px;
 }
+/* Dono button absolute hain, main (position relative) ke hisaab se 80% neeche rakhe hain */
 #btn1{
     position: absolute;
     top: 80%;
@@ -55,14 +57,30 @@ button{
     display: flex;
     justify-content: center;
     align-items: center;
+    /* overflow hidden: bada team naam box se bahar nahi niklega */
     overflow: hidden;
 
 
 }
+/* :active = dabate waqt button thoda chhota, press wala feel */
 button:active{
     scale: 0.95;
 }
+/* Team naam 250px bada, box ke center mein flex se aata hai */
 #team{
     font-size: 250px;
   
 }
+
+/* ===== MENTOR NOTES =====
+   Important Concepts:
+   - Flex column layout: main ke andar sab kuch vertical center mein hai.
+   - position absolute + parent position relative: button page ke hisaab se nahi, main ke hisaab se rakhe jate hain.
+   - button:active par scale 0.95 dabane ka feedback deta hai, bina JS ke.
+   - JS box ka background gradient badalta hai, CSS sirf shuru ka neela rang deta hai.
+   Interview Questions:
+   Q1. What does position absolute need from its parent?
+   A. A positioned ancestor, usually position relative on the parent, otherwise the element positions itself against the page.
+   Q2. What is the :active pseudo-class?
+   A. It applies styles while the element is being pressed, like shrinking the button slightly on click.
+*/
